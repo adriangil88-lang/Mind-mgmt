@@ -1,0 +1,64 @@
+  Recruiter’s Objective                                   Rogue Agents’ Objective
+   TM The Recruiter can win in either of 2 ways:          The Rogue Agents’ job is to investigate locations and attempt to track
+      • Contact and reveal a total of 9 Recruits          down the Recruiter before time runs out. They win if they successfully
+      • Reach 14:00 without getting captured              capture the Recruiter. To capture the Recruiter, an Agent must perform
+      The Recruiter can win in either of 2 ways:          the CAPTURE action while they are in the same location as the Recruiter.
+      • Contact and reveal a total of 12 Recruits
+      • Reach 16:00 without getting captured
+ Round Overview During the game round, each side will take a total of 2 turns, in the following order:             Confirmed
+                1. 1st Turn - Recruiter: The Recruiter takes 1 action and advances the Time Token.                 Mental Note
+                            - Rogue Agents: The Rogue Agents activate any 2 of their Agents.
+                3. 2nd Turn - Recruiter: The Recruiter takes 1 action, advances the Time Token, and resolves an Alert icon.
+                             - Rogue Agents: The Rogue Agents activate their remaining 2 Agents.
+                                                                                                                       TM
+          The Recruiter must do the following, in any order:                         The Recruiter must -in any order-
+            • Take 1 action                                                           • Take 1 action
+            • Move 1 Immortal                                                         • Advance the Time Token
+            • (Optional) Place 1 STEP token to move 1 Immortal again
+   The Recruiter then completes their turn by doing the following, in this order:
+     • Draw new Immortal Feature cards
+     • Advance the Time Token
+                                                                                Contacting Recruits
+                                                                       Whenever you visit a location that has 1 or
+  Recruiter Action STEP                                                more circled Features matching any of the
+      • You may not move diagonally (unless you are moving to          3 Feature cards behind your screen, you
+           or from a Temple (see below.)                               automatically contact 1 Recruit for each
+      • You may NOT move to a location you’ve already visited          circled Feature. However, you only
+          (a location with a Time already written on it).              indicate the total number of Recruits you
+      • You may move to a location occupied by an Agent.               have contacted once per round, when
+      • You may not move through Mayhem.                               the Time Token reaches an Alert icon on the Time Track.
+
+ Rogue Agents’ Turn                                                                                                  TM Training Mission
+
+ Each Agent you activate may do any of the following, in any order:                             Movement
+   • Move up to 2 spaces                                                      Your Agent may move to a new location up to 2 spaces
+   • Take 1 action: ASK, REVEAL, SHAKEDOWN, and CAPTURE.                      away, obeying the following movement rules:
+   • (Optional) Use a free action ability (if the Agent has one)              • You may move onto a location with an Immortal.
+   • (Optional) Use and discard an Ally card
+  ASK              - only without Immortal on your location -           SHAKEDOWN
+                                                                            - only with Immortal on your location -
+  Choose one Features in your location. You may not ASK about any
+  Feature in any location that is occupied by any Immortal.             1. Choose any Feature and ask the Recruiter if it
+  The Recruiter must reveal 1 visited location by placing a STEP on it.    matches any of the 3 hidden Feature cards.
+  The Recruiter must choose a location that does not already have a 2. The Recruiter must immediately reveal matches
+  STEP token or Confirmed Mental Note on it, if possible.                  and place it face-up beside the game board.
+                                                                        3. You may push the Immortal to any orthogonally
+ REVEAL            - only without Immortal on your location -              adjacent location (obey all Immortal movement rules).
+ If your Agent is on a location with a STEP token, you may discard      You may push whether or not you correctly identified
+ the STEP to ask the Recruiter when they were in that location.         one of the Recruiter’s Feature cards.
+ CAPTURE - only without Immortal on your location -
+ You may use a CAPTURE action at your location to attempt to
+ capture the Recruiter.
+
+Content Clarification                     Immortals                                 Temples
+                        • An Immortal may move to an orthogonally or                Temple locations are special
+                           diagonally adjacent location.                            in that they allow the Recruiter
+                        • Move 1 Immortal before or after your turn.                or Agents to move diagonally.
+                        • An Immortal may not move to a location occupied           A player may move to a
+                           by another Immortal                                      Temple from any diagonally
+                        • An Immortal blocks ASK!                                   or orthogonally adjacent location. If a player is at
+   RULEBOOK
+                        • Immortal Features cards are open information!             a Temple, they may move to any location that is
+fluxsafehouse.com                                                                   diagonally or orthogonally adjacent to it.
+                        • Immortals recruit with 2 features at the same time.
+

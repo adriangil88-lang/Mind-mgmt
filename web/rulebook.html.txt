@@ -1,0 +1,143 @@
+<section id="objetivo" data-t="Objetivo y fin de partida" data-k="ganar victoria reclutas tiempo 14:00 16:00 captura">
+<p><b>Reclutador (MIND MGMT).</b> No tiene figura: anota en secreto su ruta en el Mapa Secreto, escribiendo en cada casilla nueva el número siguiente (que es también la hora a la que estuvo). Gana de 2 formas.</p>
+<p><b>Entrenamiento:</b> revelar 9 reclutas, o llegar a las 14:00 sin ser capturado. <b>Partida completa:</b> revelar 12 reclutas, o llegar a las 16:00. Los Agentes <u>no</u> juegan después de que el Tiempo llegue a la última casilla.</p>
+<p><b>Agentes Rebeldes.</b> Ganan si CAPTURAN al Reclutador (acción CAPTURE estando en su misma casilla) o si el Reclutador no puede hacer ningún movimiento legal (queda encerrado).</p>
+<p>Un 12.º recluta (9.º en entrenamiento) revelado en una Alerta gana al instante; en la partida completa también puede ganar al instante por Inmortales.</p>
+</section>
+<section id="ronda" data-t="Estructura de la ronda" data-k="turno ronda orden activar levantar">
+<p>Cada bando juega 2 turnos por ronda:</p>
+<ol><li>1.er turno del Reclutador: 1 acción y avanzar el Tiempo.</li><li>1.er turno de los Agentes: activan 2 Agentes cualesquiera.</li><li>2.º turno del Reclutador: 1 acción, avanzar el Tiempo y resolver una posible Alerta.</li><li>2.º turno de los Agentes: activan los 2 restantes.</li><li>Fin de ronda: se levantan todas las figuras de Agente y empieza la siguiente ronda.</li></ol>
+</section>
+<section id="turno-rec" data-t="Turno del Reclutador" data-k="turno reclutador orden acciones inmortal tiempo">
+<p><b>Entrenamiento:</b> 1 acción + avanzar el Tiempo (en cualquier orden).</p>
+<p><b>Partida completa:</b> 1 acción, mover 1 Inmortal y (opcional) colocar 1 STEP para mover un Inmortal otra vez, en cualquier orden. Después, en este orden: robar nuevas cartas de Característica Inmortal y avanzar el Tiempo.</p>
+</section>
+<section id="step" data-t="Acción STEP (movimiento del Reclutador)" data-k="step mover casilla visitada diagonal templo mayhem encerrado">
+<p>Te mueves a una casilla <b>ortogonalmente adyacente</b> y escribes el número siguiente.</p>
+<ul><li>No puedes moverte en diagonal, salvo desde o hacia un Templo.</li><li>No puedes ir a una casilla ya visitada (con un número escrito), ni con STEP ni con MIND SLIP.</li><li>Puedes entrar en una casilla ocupada por un Agente, y no tienes que avisar.</li><li>(Completa) No puedes cruzar Mayhem.</li><li>Cada casilla se visita una sola vez por partida.</li><li>Si quedas totalmente encerrado (ni con MIND SLIP), los Agentes ganan.</li></ul>
+</section>
+<section id="slip" data-t="MIND SLIP y 2.º MIND SLIP" data-k="mind slip karl box pipe girl saltar token tiempo magician eraser">
+<p>En lugar de un STEP descartas tu token de MIND SLIP y usas la habilidad de tu carta de Reclutador. Escribes el número siguiente en la casilla nueva, <b>sin</b> escribir nada en las intermedias. Tras avanzar el Tiempo, colocas el token descartado junto al Tiempo para que los Agentes vean cuándo lo usaste.</p>
+<ul><li><b>Karl Box, el Ad Man:</b> 2 casillas en línea recta ortogonal.</li><li><b>Pipe Girl:</b> 2 casillas en línea recta diagonal.</li><li>Puedes saltar casillas ya visitadas y Mayhem, pero el destino debe ser no visitado. No contactas reclutas en lo que saltas.</li><li>Si colocas el token en la pista, debes usar el MIND SLIP entero: no puedes fingirlo ni usarlo a medias.</li></ul>
+<p><b>2.º MIND SLIP (completa):</b> los Agentes lo colocan en el tablero junto a un Templo. Si lo visitas lo dejas allí y no avisas; en cualquier turno posterior puedes descartarlo para hacer una acción MIND SLIP. No tienes que revelar que lo recuperaste hasta que lo uses.</p>
+<p class="note">SHIFT: <b>Prof. Agement (Mago)</b> y <b>The Eraser</b> son Reclutadores alternativos con otra habilidad; ver los módulos SHIFT.</p>
+</section>
+<section id="mayhem-templos" data-t="Mayhem y Templos" data-k="mayhem templo diagonal bloquea">
+<p><b>Mayhem:</b> bloquea rutas. Ni el Reclutador, ni los Inmortales ni los Agentes pueden cruzarlo (el Reclutador sí puede saltarlo con MIND SLIP). Solo bloquea el movimiento ortogonal: el diagonal (desde Templos o de Inmortales) nunca lo bloquea.</p>
+<p><b>Templos:</b> permiten movimiento diagonal. Se puede entrar a un Templo desde una casilla diagonal u ortogonal, y desde un Templo ir a cualquier casilla diagonal u ortogonal adyacente. Un Templo no es una Característica y no se puede preguntar por él.</p>
+</section>
+<section id="contacto" data-t="Contactar reclutas" data-k="reclutas contactar caracteristicas rodeadas cartas alerta">
+<p>Al visitar una casilla con Características <b>rodeadas</b> que coincidan con tus 3 cartas de Característica, contactas 1 recluta por cada una. Solo indicas el total una vez por ronda, cuando el Tiempo llega a una Alerta.</p>
+</section>
+<section id="inmortales" data-t="Inmortales (completa)" data-k="inmortal mover reclutar bloquear ask reveal capture mover extra step">
+<p>Controlas 4 Inmortales. Mientras un Inmortal esté en la casilla de un Agente, ese Agente no puede usar ASK, REVEAL ni CAPTURE. Mientras un Inmortal ocupe una casilla, nadie puede hacer ASK sobre sus Características (esté donde esté el Agente).</p>
+<p><b>Mover un Inmortal</b> (antes o después de tu acción): 1 casilla ortogonal o diagonal (aunque no sea Templo); puede ir a una casilla visitada o con Agente; no a una con otro Inmortal; no cruza Mayhem.</p>
+<p><b>Reclutar con Inmortales:</b> deben ocupar a la vez 2 casillas distintas con una Característica de una carta de RECLUTAMIENTO INMORTAL. Contactas 1 recluta, lo pones en el icono del tablero y descartas esa carta boca arriba (no se puede repetir). Puedes hacerlo cuando quieras en tu turno, hasta 2 veces por turno. Solo valen las cartas de Reclutamiento Inmortal, nunca tus 3 cartas secretas. Si hay ya 12 reclutas en iconos y pista, ganas al instante.</p>
+<p><b>Movimiento extra:</b> tras el primer movimiento de Inmortal del turno puedes colocar 1 STEP en una casilla visitada que no tenga ya STEP ni Nota Confirmada, y mover otro Inmortal. Solo una vez por turno.</p>
+<p><b>Cartas nuevas:</b> si te quedan menos de 2 cartas de Reclutamiento Inmortal, robas hasta 2 (no se pueden usar hasta tu siguiente turno). Con el mazo vacío no robas, y sin cartas los Inmortales ya no reclutan.</p>
+</section>
+<section id="tiempo" data-t="Avanzar el Tiempo y Alertas" data-k="tiempo alerta reclutas revelar pista">
+<p>Al final de tu turno mueves el Tiempo 1 casilla (debe coincidir con el número que escribiste). En una casilla blanca par tu turno termina. En una casilla impar con Alerta roja (01-05, 07, 09, 11, 13, 15) debes indicar cuántos reclutas has contactado esta ronda: cuenta todas las Características rodeadas visitadas en tus dos turnos de la ronda y coloca ese número de reclutas junto al Tiempo, sin decir cuándo se contactó cada uno. Si llegas así a 9 (entrenamiento) o 12, ganas.</p>
+</section>
+<section id="errores" data-t="Errores del Reclutador" data-k="error ilegal fallo corregir">
+<p>Si el Reclutador nota un error previo (movimiento ilegal, STEP en casilla errónea, número de reclutas mal) debe avisar. Si puede arreglarse sin cambiar el estado actual, se arregla. Si ha pasado demasiado, cuenta los turnos transcurridos y coloca esa cantidad de Notas Confirmadas en casillas visitadas, con su hora, a su elección. (El motor impide los errores.)</p>
+</section>
+<section id="turno-ag" data-t="Turno de los Agentes y movimiento" data-k="agente activar mover 2 casillas accion habilidad aliado derribar">
+<p>Activas 2 Agentes que no hayan actuado en la ronda. Cada Agente puede, en cualquier orden: moverse hasta 2 casillas y hacer 1 acción. (Completa) también usar una habilidad libre y/o un Aliado. Tras actuar, se derriba su figura hasta la siguiente ronda.</p>
+<ul><li>Cada paso es ortogonal; diagonal solo desde o hacia un Templo.</li><li>Puedes cambiar de dirección y entrar en una casilla con otro Agente o con un Inmortal; no puedes cruzar Mayhem.</li><li>En cuanto haces una acción, tu movimiento termina: no puedes hacer la acción en mitad del movimiento.</li></ul>
+</section>
+<section id="ask" data-t="ASK" data-k="ask preguntar caracteristica step nota inmortal">
+<p>Eliges una Característica de tu casilla y preguntas si el Reclutador ha visitado alguna casilla con ella. Con Inmortal en tu casilla no puedes usar ASK, ni preguntar por una Característica de una casilla ocupada por cualquier Inmortal.</p>
+<p>El Reclutador consulta su mapa. Si la ha visitado, revela <b>una</b> casilla poniendo un STEP; debe elegir una sin STEP ni Nota Confirmada si puede (sí puede elegir una con Nota sin confirmar). Si no ha visitado ninguna, o todas ya tienen ficha, declara que no puede colocar un STEP nuevo.</p>
+<p>Un Templo no es una Característica. Solo se revela 1 casilla aunque haya visitado varias, y no se debe dar pistas sobre si tenía varias opciones. Que no pueda colocar STEP nuevo también es información valiosa.</p>
+</section>
+<section id="reveal" data-t="REVEAL" data-k="reveal step nota confirmada hora cuando">
+<p>Si tu Agente está en una casilla con STEP, lo descartas y preguntas cuándo estuvo allí el Reclutador. Este consulta su mapa y pone una Nota Confirmada con la hora exacta. No puedes usar REVEAL con un Inmortal en tu casilla.</p>
+</section>
+<section id="notas" data-t="Notas mentales" data-k="notas mentales confirmada sin confirmar 15">
+<p>Cada Nota tiene lado blanco (sin confirmar) y verde (confirmada). Las blancas son libres: los Agentes pueden ponerlas, moverlas o quitarlas cuando quieran y escribirles lo que crean. Las verdes las pone el Reclutador por un REVEAL y no se pueden cambiar ni quitar. Como máximo hay 15 Notas en el tablero. Aparte de las Notas, los Agentes no pueden tomar apuntes.</p>
+</section>
+<section id="shakedown" data-t="SHAKEDOWN (completa)" data-k="shakedown carta caracteristica exponer empujar inmortal">
+<p>Solo con un Inmortal en tu casilla (empezando allí o moviéndote allí; no a mitad de movimiento).</p>
+<ol><li>Nombras cualquier Característica del tablero y preguntas si coincide con una de las 3 cartas del Reclutador.</li><li>Si acierta, la carta se revela y queda boca arriba: ya no puede usarse para contactar reclutas. El Reclutador tacha con una X cada Característica coincidente de las casillas aún no visitadas.</li><li>Puedes empujar al Inmortal 1 casilla ortogonal (respeta sus reglas de movimiento; sin Mayhem ni otro Inmortal; si no hay movimiento legal, no se empuja), aciertes o no.</li></ol>
+</section>
+<section id="capture" data-t="CAPTURE" data-k="capture capturar acierto fallo ganar">
+<p>Declaras que intentas capturar al Reclutador. Si está en tu casilla es un ACIERTO y los Agentes ganan; si no, FALLO y la partida continúa (conviene marcarlo con una Nota sin confirmar). No puede usarse con un Inmortal en tu casilla.</p>
+</section>
+<section id="habilidades" data-t="Habilidades de Agente y Aliados" data-k="meru lyme bill dusty habilidad aliado dolphin crosshairs mental block detect neuro">
+<p>Cada Agente usa su habilidad una vez por activación. Acción = cuenta como tu acción; libre = antes o después de mover o actuar, no durante.</p>
+<ul><li><b>Meru — Psychic Crosshairs (acción):</b> pregunta si el Reclutador está ahora a ≤2 casillas en línea recta ortogonal (incluida tu casilla). Responde Sí/No con sinceridad, sin poner STEP. No se usa con Inmortal en tu casilla.</li><li><b>Henry Lyme — Mental Block (siempre):</b> los Inmortales no contactan reclutas en tu casilla ni en las ortogonalmente adyacentes.</li><li><b>Bill Falls — Detect Weakness (libre):</b> antes o después de mover, puedes mover 1 casilla ortogonal un Inmortal ortogonalmente adyacente a ti (no uno que esté EN tu casilla), respetando sus reglas.</li><li><b>Dusty — Neuro Rhythm (libre):</b> mueve a cualquier Agente 1 casilla, más 1 por cada carta de Característica expuesta por SHAKEDOWN.</li><li><b>Aliado Black Ops Dolphin:</b> al hacer un ASK, antes de que responda, lo descartas: el Reclutador debe poner STEP en todas las casillas visitadas con esa Característica que no tengan STEP ni Nota Confirmada.</li></ul>
+<p>Cada Aliado se usa una sola vez por partida; con varios, un Agente puede usar más de uno en el mismo turno.</p>
+</section>
+<section id="aclaraciones" data-t="Aclaraciones del diseñador (FAQ)" data-k="faq aclaracion adyacente ortogonal diagonal step ilimitado magician tripwire">
+<p>Las aclaraciones oficiales mandan sobre el reglamento y sobre las cartas cuando chocan.</p>
+<ul><li>«Adyacente» sin más es <b>ortogonal</b>; si se quieren diagonales el texto lo dice. Mayhem no rompe la adyacencia de habilidades.</li><li>Los STEP no son un recurso limitado.</li><li>Mover un Inmortal es obligatorio cada turno si hay movimiento legal.</li><li><b>Mago (Disappearing Act):</b> eliges una dirección y cualquier casilla de esa línea que comparta una Característica, no necesariamente la más cercana. Cuenta como MIND SLIP, no puede caer en un Templo ni en una casilla visitada.</li><li><b>Tripwire con MIND SLIP:</b> cada cruce cuenta; se miran las casillas por las que pasa la línea. Dos cruces producen 2 fichas de Alerta.</li><li><b>Right-Hand Man:</b> no recluta en la casilla donde empieza su movimiento; cualquier SHAKEDOWN contra él lo elimina, acierte o no. Se mueve solo en ortogonal.</li><li><b>Original Immortal</b> no cuenta como Inmortal: no bloquea ASK, REVEAL ni CAPTURE.</li><li>Perrier usa su primera habilidad cada turno.</li></ul>
+<p class="note">Sin ruling oficial (se aplica la filosofía del diseño): Duncan y Perrier como sustitutos de Agente, forma del CHAOS (bloque 2×2), Tripwire en diagonal (el cruce por esquina no cuenta; un cruce en diagonal sí) y Mental Blast con Caja de Distracción.</p>
+</section>
+<section id="shift-gen" data-t="SHIFT: qué es y cómo se activa" data-k="shift modulos paquetes menu activar">
+<p>Los módulos SHIFT equilibran las partidas repetidas: el bando que pierde abre un paquete con más habilidades. Aquí se activan en el menú inicial (solo partida completa). El texto de cada carta sustituye al del reglamento. 14 módulos: Mayhem, Distraction, Dreamwalker, Mind Web, Mind Map, Psychic Net, PSI-SCAN, Escort Duty, Mental Blast, Right-Hand Man, Homemaker, Original Immortal, Mind Wipe y Tripwire.</p>
+</section>
+<section id="shift-mayhem" data-t="SHIFT · Mayhem (✉3)" data-k="mayhem azul sexto mind slip tercer">
+<p><b>Preparación:</b> al colocar los MIND SLIP del Reclutador en el tablero se coloca 1 token adicional junto al otro Templo; el Reclutador puede recuperarlos y descartarlos en cualquier orden.</p>
+<p><b>Add Mayhem (acción libre de los Agentes):</b> colocan un Mayhem azul entre dos casillas cualesquiera, aunque comparta esquina con otro; se queda hasta el final.</p>
+</section>
+<section id="shift-mindmap" data-t="SHIFT · Mind Map, Dark Channels, Punks y Duncan (✉3)" data-k="mind map locator dark channels punks duncan meru">
+<p><b>Mind Map:</b> el token está en las 09:00. Al llegar el Tiempo a las 09:00 el Reclutador coloca el localizador en una esquina de 4 casillas, una de las cuales debe ser su casilla inicial.</p>
+<p><b>Dark Channels (Meru):</b> en un ASK, Meru puede descartarla para preguntar por las 2 Características de su casilla; el Reclutador responde cada una por separado.</p>
+<p><b>Punks (Aliado, libre):</b> descártalo para mover a un Agente a la casilla de otro Agente.</p>
+<p><b>Duncan (Futurista):</b> como acción, puede hacer REVEAL sobre un STEP hasta 2 casillas en línea ortogonal (incluso con Inmortal en la casilla del STEP). No si hay un Inmortal en tu casilla. Sustituye a un Agente elegido por el equipo de Agentes.</p>
+</section>
+<section id="shift-distraction" data-t="SHIFT · Caja de Distracción, Mago y Nueva Captura (✉1)" data-k="distraction box magician agement capture db step oculto">
+<p><b>Caja de Distracción:</b> en un ASK, en lugar de un STEP normal puedes colocar el STEP «DB» boca abajo, oculto, en cualquier casilla que tenga la Característica pedida aunque no la hayas visitado. Los Agentes pueden descartarlo con REVEAL; entonces no se pone Nota Confirmada.</p>
+<p><b>Prof. Agement, el Mago (Disappearing Act):</b> MIND SLIP a una casilla de una línea recta ortogonal o diagonal que comparta una Característica de tu casilla; puedes pasar por casillas visitadas y Mayhem. (FAQ: cualquier casilla válida de la línea, no solo la más cercana.)</p>
+<p><b>Nueva Captura:</b> sustituye a la CAPTURE: declaras captura y adivinas 1 Característica (puede ser una ya expuesta). Si el Reclutador está en tu casilla Y la Característica es una de sus cartas, ACIERTO y ganas. Si falla cualquiera de las dos, FALLO. No con Inmortal presente.</p>
+</section>
+<section id="shift-tripwire" data-t="SHIFT · Psychic Tripwire (✉1)" data-k="tripwire alerta cruce hilo fichas camino borde">
+<p><b>Colocar (durante un MOVE):</b> hasta 7 fichas de Tripwire entre casillas, en un camino continuo con ambos extremos en el borde del tablero. No tiene que ser recto; como máximo 1 ficha entre 2 casillas. Luego se entrega al Reclutador la carta Trigger.</p>
+<p><b>Trigger:</b> el Reclutador dibuja el Tripwire en su mapa. En cada Alerta revela cuántas veces cruzó el Tripwire desde la última Alerta, con 1 ficha de Alerta por cruce (MIND SLIPs incluidos), y después revela los reclutas como siempre.</p>
+</section>
+<section id="shift-dream" data-t="SHIFT · Dreamwalker, Mind Web y 13 reclutas (✉2)" data-k="dreamwalker search mind web 13 reclutas reveal bloqueado">
+<p><b>Dreamwalker:</b> antes de elegir su inicio, el Reclutador escoge una casilla para el Dreamwalker y escribe una «D». Mientras la carta «Wake Up Dreamwalker» esté en juego, los Agentes no pueden usar REVEAL.</p>
+<p><b>Search for Dreamwalker (tras un ASK):</b> se coloca el token SEARCH en una esquina de 4 casillas de tu casilla. Si el Dreamwalker está en una de ellas, el Reclutador declara que lo habéis encontrado: se descarta la carta y se quita «Wake Up». Si no, el Reclutador gira el token para que las dos flechas formen una zona del tablero que contenga al Dreamwalker.</p>
+<p><b>Mind Web (tras un REVEAL):</b> descártala para colocar el token en una esquina de tu casilla: el Reclutador pone STEP en cada una de las 4 casillas de esa esquina que haya visitado.</p>
+<p><b>13 reclutas:</b> el Reclutador debe contactar 13 en lugar de 12.</p>
+</section>
+<section id="shift-mw" data-t="SHIFT · Mind Wipe e Insurance Agent (✉4)" data-k="mind wipe insurance agent borrado step oculto">
+<p>En un ASK puedes poner el STEP «Mind Wipe» oculto en lugar de un STEP normal, solo donde pondrías uno normal. No puede estar en el tablero a la vez que el de Distracción.</p>
+<p>Si un Agente lo descarta con REVEAL: se pone la Nota Confirmada normal y se revela la carta. Si ya están expuestas las 3 Características, no pasa nada. Si hay 2 o menos, el Agente queda <b>Mind Wiped</b>: lo sustituye el Insurance Agent (no puede usar REVEAL, CAPTURE ni SHAKEDOWN, ni su habilidad).</p>
+<p>Se recupera cuando un SHAKEDOWN expone una carta del Reclutador: se retira el Insurance Agent y el Agente vuelve al tablero en cualquier casilla del borde.</p>
+</section>
+<section id="shift-oi" data-t="SHIFT · Original Immortal, Lucky Umbrella, Wind Ventriloquism y Perrier (✉4)" data-k="original immortal umbrella paraguas wind ventriloquism perrier capture">
+<p><b>Preparación:</b> se revela 1 Característica aleatoria del mazo; el Reclutador pone el Original Immortal en una casilla con ella y 2 Lucky Umbrella en otras 2.</p>
+<p><b>Mover el OI:</b> los Agentes pueden usar parte o todo su MOVE para mover al OI con las reglas de movimiento de Agente. Al entrar en una casilla con paraguas lo recogen; con ambos recogidos el OI sale del juego.</p>
+<p><b>Lucky Umbrella (CAPTURE):</b> con los 2 paraguas, puedes descartarla para intentar capturar en tu casilla y en las 4 ortogonalmente adyacentes (ignorando Mayhem; también con Inmortales en ellas). No con un Inmortal en TU casilla.</p>
+<p><b>Wind Ventriloquism:</b> si un Inmortal está en la misma fila o columna que el OI, en vez de mover ese Inmortal puede atraer al OI 1 casilla hacia él (sin cruzar Mayhem; puede ir a una casilla con Inmortal).</p>
+<p><b>Perrier (Automatic Writing):</b> como acción libre revela 1 carta de Característica de la parte superior del mazo; tras un REVEAL puede revelar otra. (FAQ: usa su primera habilidad cada turno.)</p>
+</section>
+<section id="shift-psi" data-t="SHIFT · PSI-SCAN (✉5)" data-k="psi scan recruiter cartas numero shakedown">
+<p>Tras elegir Reclutador, las cartas de Reclutador no elegidas se ponen boca abajo, cada una con un token PSI-SCAN oculto. Tras un SHAKEDOWN, el Reclutador comprueba si el número del Inmortal objetivo coincide con un token sin revelar; si es así, revela el token y su carta de Reclutador.</p>
+</section>
+<section id="shift-rhm" data-t="SHIFT · Right-Hand Man y Catch RHM (✉5)" data-k="right hand man rhm inmortal contactar r">
+<p>Antes de colocar Inmortales se retira el Inmortal 1 y se pone el Right-Hand Man (RHM), que cuenta como Inmortal salvo que una carta diga otra cosa.</p>
+<p>En lugar de mover un Inmortal, puedes mover al RHM hasta 2 casillas ortogonales, ignorando Mayhem. Si al terminar no has visitado la casilla que ocupa, puede contactar reclutas con tus Características como si fueras tú (opcional): escribe una «R» y la ronda en esa casilla (puedes visitarla, pero no contactar tú allí). Se revelan en la siguiente Alerta. También puede reclutar como uno de los 2 Inmortales del Reclutamiento Inmortal.</p>
+<p><b>Catch RHM:</b> tras un SHAKEDOWN contra el RHM, este se retira del juego (acierte o no).</p>
+</section>
+<section id="shift-hm" data-t="SHIFT · Homemaker y CHAOS (✉6)" data-k="homemaker chaos templo 2x2 bloque agente">
+<p>Tras colocar los Inmortales, el Reclutador pone al Homemaker en un Templo a su elección. Tras cada STEP puedes mover al Homemaker 1 casilla ortogonal (o diagonal desde/hacia un Templo). Puede cruzar Mayhem, pero nunca compartir casilla con un Inmortal. No cuenta como Inmortal.</p>
+<p>Si el Homemaker comparte casilla con un Agente, se retira y se pone el token CHAOS cubriendo su casilla y otras 3. Se mueve al Agente por la distancia ortogonal más corta a una casilla no cubierta, en la dirección que elijas. Los Agentes nunca pueden entrar en casillas con CHAOS (el Reclutador y los Inmortales sí).</p>
+</section>
+<section id="shift-mb" data-t="SHIFT · Mental Blast (✉6)" data-k="mental blast mb flecha direccion step nota">
+<p>Tras un REVEAL, SHAKEDOWN o CAPTURE, los Agentes pueden dar al Reclutador 1 token MB de su elección. Cada token indica una dirección. Si el Reclutador salió alguna vez en esa dirección de una casilla que ahora tiene STEP o Nota Confirmada, debe elegir una de esas casillas y poner allí el token orientado. Si no hay ninguna, el token se descarta. Una vez colocado o descartado, no se vuelve a usar.</p>
+<p>Si el STEP de Distracción está en el tablero, el Reclutador siempre puede poner 1 MB sobre él, haya o no visitado esa casilla (máximo 1 MB ahí).</p>
+</section>
+<section id="shift-escort" data-t="SHIFT · Escort Duty y The Eraser (✉7)" data-k="escort duty animal girl decoy inquiries witness protection eraser eliminar">
+<p><b>Escort Duty:</b> se barajan 4 cartas (Animal Girl + 3 señuelos) y se pone una boca abajo bajo cada Agente. Cada jugador puede mirar las de sus Agentes y mostrarlas a su equipo, pero no al Reclutador. Recomendado jugar la primera vez sin otros paquetes.</p>
+<p><b>Witness Protection (MOVE):</b> antes o después de mover, si estás en la casilla de otro Agente o ortogonalmente adyacente a él, podéis intercambiar cartas sin revelar si lo hacéis. No con Mayhem entre vosotros; en diagonal solo si alguno está en un Templo.</p>
+<p><b>Make Inquiries (en lugar de mover un Inmortal):</b> pregunta a los Agentes si el que escolta a Animal Girl está en una casilla que comparte alguna Característica con las que ocupan tus Inmortales. Responden Sí/No con sinceridad.</p>
+<p><b>Eliminación:</b> tras un STEP a la casilla de un Agente, o tras mover un Inmortal a ella, puedes intentar eliminar a Animal Girl: ese Agente revela su carta. Si es Animal Girl, ganas al instante; si es señuelo, se pone una Nota Confirmada con la hora actual en tu casilla.</p>
+<p><b>The Eraser (Reclutador):</b> te mueves en línea recta ortogonal hasta que Mayhem o el borde te bloquee; puedes pasar por casillas visitadas, pero si la casilla a la que irías ya está visitada no puedes ir en esa dirección.</p>
+</section>
+<section id="shift-net" data-t="SHIFT · Psychic Net y Dusty's Army (✉7)" data-k="psychic net dusty army anular reclutar">
+<p><b>Psychic Net (durante un MOVE):</b> colocas el token en tu casilla; el Reclutador la marca. Ni el Reclutador ni los Inmortales pueden contactar reclutas en esa casilla ni en las ortogonalmente adyacentes. Si un Inmortal entra en la casilla del Net, este se retira (y puede volver a colocarse con la habilidad).</p>
+<p><b>Dusty's Army (Aliado):</b> cuando un SHAKEDOWN revela una carta del Reclutador, puedes descartarlo para retirar del juego al Inmortal objetivo.</p>
+</section>

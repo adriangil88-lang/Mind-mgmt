@@ -1,0 +1,756 @@
+What have you gotten into?                                                                                                    Components & assets for you to manipulate.
+Working from the shadows, and living in the edges of your subconscious, MIND MGMT has been using psychically-
+powered agents to stop global crises since before you were born. Pandemics? World Wars? Trust us, it could have been
+much worse. MIND MGMT is always there and we are always looking for new agents. We have deployed covert operatives
+around the world to recruit individuals who display psychic aptitude that is... above average. If you have opened the box
+and you can read this? If you have opened the box and can read this, and the materials inside don’t look like pieces from a
+forgotten board game of yesteryear, then you have the aptitude that we are looking for.
+     Unfortunately, some rogue agents want to put an end to MIND MGMT. These rogue agents think they know what’s                                                                                           1 Mental Screen
+best for the world and they are now using their own psychic abilities to prevent us from achieving our benevolent,
+world-saving goals.
+     In this psychic espionage “game,” one player is the MIND MGMT Recruiter,
+who must scour the city for new recruits
+without revealing their position
+or goals. All other players are                                                                                                                                                                                 1 Double-sided Setup      1 Ally card
+Rogue Agents, who must try to                                                                                                                                                                                      Reminder card
+stop MIND MGMT before they                                                                                                                    1 Game Board
+acquire too many new recruits                                                                                                                                                          1 Secret Map
+and solidify their stranglehold
+on world events!
+
+
+                                                                                                                                      5 Rogue Agent Action cards
+                                                                                                                                   (Move, Ask, Reveal, Shakedown, Capture)
+                                                                                                                                                                             4 Agent cards (double-sided)                  16 Feature cards
+
+
+
+
+                                                                                               ,                                       2 Recruiter Action cards
+                                                                     o r   t h e   smartest                                                (Step, Move Immortal)                 4 Agent figures
+                                                            oking f                       o join
+                                                   We’re lo able recruits t ’re                                                                                                                            2 Recruiter cards    2 Potential Recruiter cards
+                                                              pt                             u
+                                                    most ada , so whether yo he                                                                        mw    mw
+
+
+                                                              M  T                           rt
+                                                    Mind MG the Recruiter o to                                                  2 Mind Slip Tokens     mw    mw
+
+                                                               g                             ou
+                                                     controllin nts, we expect y me!”                                                                                               4 Immortal figures
+                                                                g e                             ga
+                                                       Rogue A e top of your “
+                                                                                                                                                       mw    mw
+
+
+
+
+                                                               at th
+                                                    perform
+                                                                                                                                                       mw    mw
+
+
+                                                                                                    a
+                                                                           h i s  “  g a me” has                                  1 Time Token              8 Step tokens
+                                                                                                                                                                                                                       15 Mental Note tokens
+                                                                     d, t                          t to
+                                                          That sai ve, and we wan role
+                                                                      cu r                      your
+                                                         learning            u  n derstand p end.
+                                                                   e  y o u                      e
+                                                        make sur mping in the de the                                                                                                 2 dry-erase markers
+                                                           befor  e  ju                          out
+                                                                        o w i n g  p  ages lay raining
+                                                             The foll introductory T he                                        5 Mayhem tokens               12 Recruit tokens
+                                                                                                                                                                                                                         14 SHIFT packages
+                                                                                                                                                                                                                                 TM
+
+                                                                     r the                          you t
+                                                          rules fo which will teach
+                                                                                                       e full
+                                                              Mission, ls, as well as th ough
+                                                                           nta
+                                                              fundame ay want to play re
+                                                                                                        thr                   Training Mission
+                                                                          ou   m                       befo
+                                                             game. Y raining missions .”
+                                                                              t                         me
+                                                                 several               t h e real “ga                         If this is your first time playing the game, then follow along using the Training Mission side of the Setup Reminder card
+                                                                     taking       o n                                         and read the core rules plus any section marked with the TRAINING MISSION green highlight, and skip over
+                                                                                                                              any of the FULL GAME rules (in the orange highlight) throughout this rule book. Once you’re ready to try the full game,
+                                                                                                                              then follow along using the Setup Reminder card and read the core rules and any section marked with the
+                                                                                                                              FULL GAME highlight and skip over any of the TRAINING MISSION rules.
+
+
+                                                                                                                              IMPORTANT: It is important to set up the Game Area, the Recruiter, and the Rogue Agents in the correct order. This is to
+                                                                                                                              ensure that players have the correct information they need to make setup decisions.                                    3
+Game Area Setup                                                                                           Training Mission             Full Game
+                                                                                                                                                                    U.
+                                                                                                                                                                                                             V.
+                                                                                                                                                                                                                                       E.
+                                                                                                                                                                                                                                                                                     S.
+ A. One player volunteers or is randomly selected to play as                  Hidden Starting Location: When the Recruiter chooses their
+    the MIND MGMT Recruiter. All other players are Rogue                      starting location, they do not reveal it to the Rogue Agents.
+    Agents.                                                                O. The Recruiter shuffles the Feature cards and draws 3 at random.
+ B. Place the game board face-up on the table. The board should be           They secretly look at them and place them face-up behind their
+    oriented so the Recruiter’s side is closest to the Recruiter (see        screen where the Rogue Agents cannot see them. On their
+    diagram). The opposite side is the Rogue Agents’ side.                   Secret Map, the Recruiter circles every Feature that matches
+                                                                             any of their 3 cards.                                                                                                                                                    T.
+    IMPORTANT: The game board shows a map of the city of
+    Zanzibar. It is divided up into square locations, each of which        P. The Recruiter then performs 4 STEP Actions and marks them on                                                                                        R.
+    has 2 Features.                                                           their secret board (as “2,” “3,” “4,” and “5”).                                                                                      R.
+                                                                              IMPORTANT: If this is your first time playing, make sure you
+ C. Mayhem Tokens: 5 Mayhem tokens will be added to the board.
+                                                                              first read how to do a STEP Action on page 7 of this rulebook.
+   A Mayhem token is placed between any 2 locations on the board.                                                                                                                             C.
+                                                                              Remember, you may only visit each location once                            S.
+   No one may place a Mayhem token such that it touches another                                                                                                                                                                                                                                  F.
+   Mayhem token (either an “L”, or in a long line). The Recruiter             and you cannot step through Mayhem tokens.
+   places 1 Mayhem token first, then going clockwise, each player                                                                                                                                                                           C.
+                                                                           Q. The Recruiter collects Recruits during their starting STEPs by
+   places 1 Mayhem token until they are all placed.
+                                                                             visiting locations with circled Features. After the first 4 STEPS
+ D. Place the Time Token next to “01:00-05:00” on the Time Track.            are complete, the Recruiter counts the number of circled features
+                                                                             on locations marked 1 through 5 and places that number of
+                                                                             Recruit tokens from the supply next to the “01:00-05:00”                                                T.                                                 R.
+ E. Place each of the Rogue Agents’ Action cards under the appropri-
+                                                                             space on the Time Track.
+    ate labels on the Rogue Agents’ side of the game
+    board, so that the action’s description is visible to everyone.        R. Place Immortals: The Recruiter places 4 Immortal figures on
+    Then do the same for the MIND MGMT Action card(s) on the                 the game board, obeying the following restrictions:                     S.                                                                                                    T.
+                                                                                                                                                                                                                                                                   G.                      S.
+    Recruiter’s side.                                                            • Each Immortal must be placed in a different location.
+                                                                                 • Immortals may not be placed at locations on the outside                                                                                   C.
+ F. Place the Mental Note tokens, STEP tokens, and Recruit                         edges of the game board (where the Agents will start).                                                          R.
+    tokens in a supply off to the side.
+                                                                                                  ROGUE AGENTS SETUP                                     N.         1
+ G. Use 1 Recruit token to cover each of the “15:00” and “16:00”
+                                                                                                                                                                                                                                                                                             W.
+   spaces of the Time Track. (This is to show the Training Mission         S. The Rogue Agents take 1 dry-erase marker to share.
+   is 2 turns shorter than the full “game.”)                                  Then they distribute the 4 Agent cards as evenly as possible           mw
+
+
+
+ H. You should now have a total of 9 Recruits in the supply.                  between their players:
+                                                                                                                                                    mw   F.
+                                                                              2-player game: The lone Rogue Agent controls all 4
+                                                                                                                                                                                                                                                 C.
+                                                                                                                                                                               mw
+
+
+
+    There should be a total of 12 Recruits in the supply.                     3-player game: Each of the 2 Rogue Agents controls 2 Agents.           mw
+                                                                                                                                                               mw                                                 C.
+                                                                              4-player game: Each of the 3 Rogue Agents controls 1 Agent.
+                                                                              The 4th Agent is controlled by all Rogue Agents.                           mw
+
+
+
+
+                                                                                                                                                         mw
+                           RECRUITER SETUP                                                                                                                                                                                   T.                                                             F.
+                                                                              5-player game: Each of the 4 Rogue Agents controls 1 Agent.
+
+
+
+
+                                                                                                                                                              mw
+ I. The Recruiter takes the Secret Map, Mental Screen, and
+                                                                              Each Rogue Agent places their Agent card(s) in front of them,
+    1 dry-erase marker. They place their Secret Map behind their              with the side that does not have any printed abilities face-up.
+    Mental Screen, orienting it to match the game board.                      Note: On the Training Mission, Agent cards do not have special                              B.                                                                                                    D.
+    IMPORTANT: True to its name, the Secret Map should never                  abilities, so it does not matter how players select them.                                                                                                                    X.           Q.
+    be shown to the Rogue Agents at any time during
+    the game.                                                                Choose Agents: When the Rogue Agents choose Agents to                                                                      E.
+                                                                             control, they place their Agent cards with the ability text face-up.
+ J. Mark Mayhem: Before choosing their starting location, the                They may either choose Agents randomly, or choose them based
+    Recruiter marks the location of all Mayhem tokens on their Secret        on their abilities.
+    Map. They may not pass through any Mayhem tokens during their
+    first STEPs.                                                           T. Each Rogue Agent takes the Agent figure(s) matching their
+                                                                              Agent card(s), and places them in any location(s) on the outside                                                                                                                                 K.
+ K.The Recruiter takes 1 MIND SLIP token and places it in front of            edge of the game board.
+   their Mental Screen, visible to the Rogue Agents.
+                                                                           U. Place both Potential Recruiter cards under the POTENTIAL
+ L. The Recruiter either chooses or randomly draws 1 Recruiter                label on the Rogue Agents’ side of the board. This is so the
+    card, secretly looks at it, and places it behind their Mental Screen      Rogue Agents know which special abilities the Recruiter might
+    where the Rogue Agents cannot see it. They return the card that           have.                                                                                                      I.
+    was not selected to the box (being careful not to show it).
+    IMPORTANT: The Recruiter cards (with the blue background)              V. Ally Card: The Rogue Agents place any Ally cards they have
+    are used by the Recruiter, whereas the Potential Recruiter cards          access to face-up under the ALLIES label. (The Rogue Agents
+    (with the brown background) are used by the Rogue Agents to try           start with 1 ally, Black Ops Dolphin, but may unlock others in
+    to identify the Recruiter. (See below)                                    SHIFT packages.)                                                                                                                                                              Unused Components:
+                                                                                                                                                                                                                                                            Place the following items in the box.
+ M.The Recruiter chooses a starting location by writing “1” on any         W.Place 2nd MIND SLIP: The Rogue Agents choose a location on                                                                                                                     They are not used in the Training
+                                                                                                                                                                                                                        P.
+   location on their Secret Map (NOT on the game board!)                     the board that is orthogonally or diagonally adjacent to one of                                                                                                                Mission.
+                                                                             the Temples, and place the Recruiter’s 2nd MIND SLIP token                                             O.                                            J.
+   IMPORTANT: Unless you’re feeling really tricky, it’s a good idea                                                                                                                                                                                            • The 4 Immortal figures
+                                                                             there.
+   to choose a starting location that’s not on the outside edge of the                                                                                                                                                                                         • The Ally card (Black Ops Dolphin)
+   board, which is where the Agents will start.                                                                                                                                                                              M.                                • The MOVE IMMORTAL and
+                                                                           X. The Recruiter then draws an additional 2 Feature cards from the                                  B.
+ N.The Recruiter reveals their starting location to the Rogue Agents.         deck and places them face-up under the IMMORTAL RECRUIT-                                                                                                                                SHAKEDOWN Action cards
+   They do this by taking a Mental Note token from the supply,                ING label on their side of the board.                                                                                                                                            • The 5 Mayhem tokens
+                                                                                                                                                                     Recruiter Sits here.                                                                      • 1 of the MIND SLIP tokens
+   flipping it to its “Confirmed” (green) side, and writing a “1” on it.
+                                                                           Y. Start the game with the Recruiter’s first turn!                                                                      L.                                                          • 1 of the Recruit tokens
+   They place the token on the location on the game board that
+                                                                                                                                                                                                                                                               • All SHIFTTM Packages
+4 corresponds to the “1” they wrote on their Secret Map.                                                                                                                                                                                                                                              5
+Overview                                                                    TM Training Mission        FG Full Game                                                                          Recording Hidden Movement
+                                                                                                                                                                                             As the Recruiter, you do not have a figure to move around
+                                                                                                                                                                                             on the board. Instead, you secretly track your movements on
+Recruiter’s Objective                                                                                                                                                                        your Secret Map.
+During the “game,” the Recruiter secretly moves around the board, marking each location they visit on their Secret Map.                                                                          Each time you visit a new location, you write a number on
+They must evade detection by the Rogue Agents, while visiting specific Features to contact Recruits.                                                                                         that location on your Map. The number that you write always
+                                                                                                                                                                                             follows the previous number you wrote. This will create a
+         The Recruiter can win in either of 2 ways:                                                                                                                                          numbered path around the board.
+TM
+         • Contact and reveal a total of 9 Recruits
+         • Reach 14:00 without getting captured                                                                                                                                              For example, at the start of the game, you will have the num-
+                                                                                                                                                                                             bers “1” through “5” written on your Map. When you move to
+If the Recruiter reveals that they have collected a 9th Recruit, they win immediately. Alternatively, if the Time Token                                                                      a new location on your first turn, you will write a “6” there.
+reaches 14:00 (the last space on the Time Track), the Rogue Agents run out of time and the Recruiter wins (even if they
+have not collected any Recruits).
+
+IMPORTANT: The Rogue Agents do not get to take a turn after the Time Token reaches 14:00.
+
+
+       The Recruiter can win in either of 2 ways:
+FG
+       • Contact and reveal a total of 12 Recruits                                                                            Recruiter Action
+       • Reach 16:00 without getting captured                                                                                 You have 2 available actions: STEP or STEP using your MIND SLIP.
+                                                                                                                              STEP action
+If the Recruiter reveals that they have collected a 12th Recruit, they win immediately. Alternatively, if the Time Token      When you use the STEP action, you may move to any orthogonally adja-
+reaches 16:00 (the last space on the Time Track), the Rogue Agents run out of time and the Recruiter wins (even if they       cent location on your Secret Map and write down the number that follows
+have not collected any Recruits).                                                                                             the previous number you wrote. This number also indicates the time that
+                                                                                                                              you were on this location and will always match where the Time token is by
+IMPORTANT: The Rogue Agents do not get to take a turn after the Time Token reaches 16:00.                                     the end of your turn. You must obey the following movement rules:
+                                                                                                                              • You may not move diagonally (unless you are moving to or from a
+Rogue Agents’ Objective                                                                                                          Temple (see below.)
+                                                                                                                                                                                                                   EXAMPLE 1: For the Recruiter’s 6th
+                                                                                                                              • You may NOT move to a location you’ve already visited (a location
+The Rogue Agents’ job is to investigate locations and attempt to track down the Recruiter before time runs out. They win if                                                                                      move, they can move to any location with a
+                                                                                                                                  with a Time already written on it).                                            green check mark but they cannot move to
+they successfully capture the Recruiter.                                                                                      • You may move to a location occupied by an Agent (and you do not                          any location with a red X.
+To capture the Recruiter, an Agent must perform the CAPTURE action while they are in the same location as the Recruiter           have to reveal that you’ve done so!)
+(page 14). If the Recruiter is captured, the Rogue Agents win immediately.                                                                                                                                                Mayhem
+                                                                                                                              FG     • You may not move through Mayhem.
+                                                                                                                                                                                                                   FG      Mayhem changes the layout of the
+Round Overview                                                                                                                       MPORTANT:                                                                             game board by blocking certain
+                                                                                                                                • You may visit each location only once each game. This means there                        routes. Neither the Recruiter,
+During the game round, each side will take a total of 2 turns, in the following order:                                                                                                                            the Immortals, nor the Agents may move
+  1. 1st Turn - Recruiter: The Recruiter takes 1 action and advances the Time Token.                                              can only ever be a single number on each location. If there is already
+                                                                                                                                                                                                                  through Mayhem tokens. (However, the
+  2. 1st Turn - Rogue Agents: The Rogue Agents activate any 2 of their Agents.                                                    a number written on a location, you can’t move there, whether you’re            Recruiter can jump over Mayhem using
+  3. 2nd Turn - Recruiter: The Recruiter takes 1 action, advances the Time Token, and resolves an Alert icon.                     using STEP or MIND SLIP!                                                        MIND SLIPs.)
+  4. 2nd Turn - Rogue Agents: The Rogue Agents activate their remaining 2 Agents.                                               • In the rare event that you become totally boxed in and have no way
+  5. Round End: Stand up each of the Agent figures on the board and begin the next round.                                         to move to any location that you have not already visited, the Rogue            IMPORTANT: Mayhem tokens only block
+                                                                                                                                  Agents immediately win!                                                         orthogonal movement. Diagonal movement
+
+Recruiter’s Turn
+                                                                                                                                                                                                                  (from Temples or with Immortals) is never
+                                                                                                                                                                                                                  blocked by Mayhem.
+                                                                                                                                Contacting Recruits
+                                                                                                                                Whenever you visit a location that has 1 or
+TM       The Recruiter must do the following, in any order:                                                                     more circled Features matching any of the                             Temples
+          • Take 1 action                                                                                                       3 Feature cards behind your screen, you                               Temple locations are special
+          • Advance the Time Token                                                                                              automatically contact 1 Recruit for each                              in that they allow the Recruiter
+                                                                                                                                circled Feature. However, as you’ll see                               or Agents to move diagonal-
+                                                                                                                                when you get to Advance Time Token, you                               ly. A player may move to a
+       The Recruiter must do the following, in any order:                                                                       only indicate the total number of Recruits
+FG                                                                                                                                                                                                    Temple from any diagonally
+         • Take 1 action                                                                                                        you have contacted once per round, when                               or orthogonally adjacent location. If a player is at
+         • Move 1 Immortal                                                                                                      the Time Token reaches an Alert icon on the Time Track.               a Temple, they may move to any location that is
+         • (Optional) Place 1 STEP token to move 1 Immortal again
+                                                                                                                                In Example 1, the Recruiter contacted 1 Recruit on their fifth        diagonally or orthogonally adjacent to it.
+                                                                                                                                move, and if they either move up or move to the right, they’ll        In Example 1, the Recruiter could move diagonally
+The Recruiter then completes their turn by doing the following, in this order:
+                                                                                                                                contact one more Recruit.                                             into the Temple on their 6th move if they want.
+  • Draw new Immortal Feature cards
+  • Advance the Time Token
+6                                                                                                                                                                                                                                                             7
+MIND SLIP action                                                                                                                  FG     Immortals
+Instead of a regular STEP action, you can discard your MIND SLIP                                                                          As the Recruiter, you control 4 Immortals you can use to
+token to use the special MIND SLIP action detailed on your Recruiter                                                             help contact Recruits and disrupt the Rogue Agents.
+card. Each Recruiter card has a different MIND SLIP ability.                                                                     While an Immortal is in a location with an Agent, the Immortal pre-
+When you use a MIND SLIP:                                                                                                        vents the Agent from using ASK, REVEAL, or CAPTURE actions.
+   1. Write the next number on your new location on your Secret Map (as                                                          Additionally, while an Immortal occupies a location, the Agents may
+    with a STEP). Do not write a number on any locations between your                                                            not ASK about any Features in that location (regardless of where
+                                                                                   EXAMPLE 2
+    old location and your new one.                                                                                               the Agent is on the board). Immortals can also contact Recruits
+                                                                                                                                 by visiting the Features shown on the Immortal Recruiting Fea-
+   2. After you advance the Time Token, place your discarded MIND SLIP                                                           ture cards, though they must visit at least 2 matching Features
+    token on the Time Track beside the Time Token to show the Rogue                                                              at the same time (see below.)
+    Agents when you used it. (See example 2.)
+IMPORTANT:                                                                                                                       Immortal Move
+    • When you MIND SLIP, you “jump over” any intervening locations                                                              Before or after taking an action on your turn, you may move 1
+      without visiting them. You may not contact any Recruits in locations you                                                   Immortal of your choice. You must obey the following rules:
+      jump over, but you may jump over locations you’ve already visited. This                                                      • An Immortal may move to an orthogonally or diagonally
+      can get you out of a tight spot!                                                                                                adjacent location (even if they are not at a Temple).
+    • If you place your MIND SLIP token on the Time Track, you must use                                                            • An Immortal may move to a location the Recruiter has
+      your MIND SLIP to its full extent. You may not pretend to use, or only                                                          visited.                                                                     EXAMPLE 4: On the Recruiter’s first turn, after
+      partially use, a MIND SLIP to try and trick the Rogue Agents.                                                                • An Immortal may move to a location occupied by an Agent.                      taking a STEP action, she moves 1 of her Immor-
+                                                                                                                                   • An Immortal may not move to a location occupied by another                    tals onto a Dream Bus. She already has another
+                                                                                     EXAMPLE 3: For the Recruiter’s 6th               Immortal.
+                                                                                  move, they could use their Mind Slip to slip                                                                                     Immortal at a Dream Bus location at the bottom
+                                                                                                                                   • An Immortal may not move through a Mayhem token.                              right of the board. Since her Immortals are on 2
+                                                                                 through the crowds and skip over a location.
+                                                                                  This example shows how Karl Box, The Ad                                                                                          different Dream Bus, and the Dream Bus Feature
+                                                                                                                                 TIP: We recommend that you place each Immortal in the top left
+                                                                                           Man uses his Mind Slip.                                                                                                 card is under IMMORTAL RECRUITING, she may
+                                                                                                                                 corner of their location, so the Features on that location remain                 immediately contact a Recruit.
+                                                                                                                                 visible to all players.
+Recruiter Cards                                                                                                                                                                                                    The Recruiter takes a Recruit from the supply and
+                                                                                                                                                                                                                   places it on the Dream Bus at the top right of the
+                            Karl Box, Ad Man                                          Pipe Girl                                  Immortal Recruiting                                                               game board, and then discards the Dream Bus
+                            MIND SLIP:                                                MIND SLIP:                                 Like the Recruiter, the Immortals have Feature cards showing                      Feature card face-up.
+                            Elemental Advertising                                     Smoke Screen                               where they can contact Recruits. However, the Immortals’ Feature
+                                                                                                                                 cards are visible to the Rogue Agents.
+                            Move to a location 2 spaces                               Move to a location 2 spaces away in
+                                                                                                                                 In order to contact a Recruit, your Immortals must occupy 2 different locations (at the same time) that both have a
+                            away in a straight orthogonal                             a straight diagonal line. You may pass
+                                                                                                                                 Feature shown on 1 of the Feature cards under IMMORTAL RECRUITING.
+                            line. You may pass through                                through locations you’ve visited and
+                            locations you’ve visited and                              you may pass through                       Once your Immortals are in position, immediately reveal a contacted Recruit by placing 1 Recruit from the supply on the
+                            you may pass through                                      Mayhem tokens.                             matching Feature icon at the top right of the game board. Then discard that Feature card from the Immortal Recruiting
+                            Mayhem tokens.                                                                                       area, leaving it face-up for the Rogue Agents to see. Your Immortals may not contact Recruits at this Feature again.
+                                                                                                                                 As soon as a Recruit is contacted by your Immortals, it is counted towards the total of 12 Recruits that you need to win.
+                                                                                                                                 IMPORTANT:
+                                                                                                                                  • The Recruiter may use their Immortals to contact Recruits at any time on their turn, and may contact Recruits up to
+                                                                                                                                    twice per turn (once per Feature card).
+FG       2nd MIND SLIP                                                                                                            • Immortals may not use the Recruiter’s Feature cards (the 3 cards behind their screen) to contact Recruits. They may
+         During Setup, the 2nd MIND SLIP token is placed on the game board by the Rogue Agents. If you are able to                  only use their own IMMORTAL RECRUITING cards.
+retrieve this token, you may use it to take a 2nd MIND SLIP action.                                                               • Normally the Recruiter can only win by contacting their 12th Recruit when the Time Token is moved to an Alert Icon,
+To retrieve the MIND SLIP token, you must visit the location where it is placed. When you visit it, leave it on the game            however, it’s possible to win the game by using Immortals. After an Immortal contacts a Recruit, if there are now 12
+board, and do not tell the Rogue Agents you have visited it.                                                                        Recruit meeples on the Feature icons and Time Track, then the Recruiter wins immediately.
+                                                                                                                                  •There is only 1 copy of each Feature in the Feature card deck, which tells the Rogue Agents that any Feature card that
+Once you have visited the token, on any subsequent turn you may discard it from the board to take a MIND SLIP action.               appears under IMMORTAL RECRUITING is not one of the Recruiter’s 3 Feature cards.
+Place the discarded token next to the Time Track as normal.
+
+IMPORTANT: You do not have to reveal to the Rogue Agents that you have retrieved the MIND SLIP token until (and unless)
+you actually use it!
+                                                                                                                                 Oops! Recruiter Mistakes
+                                                                                                                                 The Recruiter may occasionally make a mistake, such as making an illegal move, placing a STEP token on the wrong location, or revealing the
+                                                                                                                                 wrong number of Recruits.
+                                                                                                                                    If the Recruiter notices a previous mistake they made, they must announce to the Rogue Agents that a mistake was made. If they can fix it
+                                                                                                                                 without changing the current game state (for example if they need to remove 1 previous revealed Recruit), they must immediately do so.
+                                                                                                                                    If too much has happened since the mistake was made, the Recruiter must count the number of turns since the mistake, and place that
+                                                                                                                                 many Confirmed Mental Notes on locations they’ve visited, marked with the Time they were there. They may choose which locations they
+8                                                                                                                                reveal this way.9                                                                                                                            9
+Extra Immortal Move                                                                                                             EXAMPLE 6: On her first turn, the            On her second turn, the Recruiter             The Recruiter counts the
+After you move an Immortal for the first time on your turn, you may choose to reveal a location you’ve visited in order to        Recruiter visits a location with 1         visited a new location with another            total number of circled
+make a second move with an Immortal of your choice. This can be a good way to contact an extra Recruit or protect an            circled Feature. She writes a “6” on        circled feature, writes a “7,” and then       Features on the locations
+important location, as long as you feel confident that you won’t give away your position.                                      that location on her Secret Map, and           moves the Time Token to “07:00.”              marked “6” and “7” and
+                                                                                                                              then moves the Time Token to “06:00.”         This space has an Alert icon, so she          places 2 Recruit meeples
+To make an extra Immortal move:                                                                                               Because there is no Alert icon on this        must now reveal how many Recruits             next to “07:00.” The Rogue
+      1. Place 1 STEP token on any location you have visited that does not already have a STEP token or Confirmed               space, she doesn’t reveal that she                she’s contacted this round.                Agents now know the
+         Mental Note.                                                                                                                 has contacted a recruit.                                                              Recruiter has visited 2
+      2. Move 1 Immortal of your choice, obeying all rules for moving Immortals.                                                                                                                                         Features this round, but do
+                                                                                                                                                                                                                           not know which locations
+IMPORTANT: The Recruiter may only make an extra Immortal move once per turn.                                                                                                                                             she visited, or exactly when
+                                                                                                                                                                                                                               she visited them.
+
+
+
+
+                                                                 In order to make an extra move, she must place
+                                                                                                                             Rogue Agents’ Turn
+         EXAMPLE 5: Continuing from Example 4, the
+         Recruiter realizes she can contact a second             a STEP token. She decides to place it on her                                                                                            TM Training Mission           FG Full Game
+         Recruit if she moves her Immortal at the top            position on turn 3. This allows her to move her
+         of the board to an adjacent Faraday Mind Tree           Immortal to a 2nd Faraday Mind Tree location                        As the Rogue Agents, you must activate any 2 Agents who have not yet acted this round. Each Agent you activate
+                                                                                                                             TM
+         location since she already has an Immortal at           and place a new Recruit meeple at the top right                     may do any of the following, in any order:
+         one other Faraday Mind Tree location. With an           of the game board.                                                   • Move up to 2 spaces
+         extra move, she can do it this turn!                                                                                         • Take 1 action
+
+
+                                                                                                                             FG     Each Agent you activate may do any of the following, in any order:
+Draw New Immortal Feature Cards                                                                                                       • Move up to 2 spaces
+After you take an action and your Immortal(s) move, if you have fewer than 2 Feature cards under IMMORTAL                             • Take 1 action
+RECRUITING, draw new Feature cards until you have 2. These are now the Features your Immortals may use to contact                     • (Optional) Use a free action ability (if the Agent has one)
+Recruits. You cannot use your Immortals to recruit from these new Feature cards until your next turn.                                 • (Optional) Use and discard an Ally card
+IMPORTANT: If there are no Feature cards left in the deck, you may not draw new cards for your Immortals.
+If you have no Feature cards under IMMORTAL RECRUITING and the deck is empty, your Immortals can no longer                   After an Agent has been activated, knock their figure over to indicate that they may not activate again until the
+contact Recruits!                                                                                                            following round.
+
+                                                                                                                             Agent Movement
+Advance Time Token                                                                                                           Your Agent may move to a new location up to 2 spaces away,
+At the end of your turn, move the Time Token one space forward on the Time Track. (The Time Track should now match           obeying the following movement rules:
+the Time you wrote on your Secret Map.)
+If the token reaches a white even-numbered space, your turn is now over.                                                          • Each move must be to an orthogonally adjacent
+If the token reaches an odd-numbered space with a red Alert icon, you must now indicate how many Recruits you have                  location. You may not move diagonally (unless you
+contacted this round. Count all circled Features that you visited on both your turns this round, and place that many                are moving to or from a Temple (see page 7.)
+Recruit meeples from the supply next to the Time Token. You do not specify at which time each Recruit was contacted.              • You may change direction during your movement.
+                                                                                                                                  • You may move to a location occupied by
+TM      If you have revealed your 9th Recruit, you immediately win! If not, your turn is now over.                                  another Agent.
+                                                                                                                                  • As soon as you take an action, your move is over. You
+ FG    If you have revealed your 12th Recruit, you immediately win! If not, your turn is now over.                                  may not use your action during your move.
+                                                                                                                                     • You may move onto or through a location with
+                                                                                                                             FG        an Immortal.                                                 EXAMPLE 7: Here are all the legal moves Bill
+                                                                                                                                     • You cannot move through a Mayhem token.                     can make by moving 1 or 2 spaces. Remember,
+                                                                                                                                                                                                  Bill can move in AND out of the temple diagonally
+                                                                                                                                                                                                                   or orthogonally.
+10                                                                                                                                                                                                                                                      11
+Agent Action
+TM      Each Agent has 3 available actions: ASK, REVEAL, and CAPTURE.
+
+FG      Each Agent has 4 available actions: ASK, REVEAL, SHAKEDOWN, and CAPTURE.
+
+
+ASK action
+When you take an ASK action, choose one of the Features in your location and ask if the Recruiter has visited any
+location with that Feature.
+        If you are at a location with one of the Immortals, you may not use the ASK action. Additionally, you may not ASK
+ FG
+        about any Feature in any location that is occupied by any Immortal.
+The Recruiter must consult their Secret Map to see if they have visited 1 or more locations with that Feature. If they have,        EXAMPLE 10: Bill is on a                 The Recruiter looks at her Secret Map              She is forced to place a
+they must reveal 1 such location by placing a STEP token on it on the game board.                                                    location with a Subliminal            and sees that she has visited 2 locations          STEP token on the location
+                                                                                                                                 Billboard, and decides to ASK              with Subliminal Billboards. However, one          she visited on turn 7, which
+The Recruiter must choose a location that does not already have a STEP token or Confirmed (green) Mental Note on it,
+                                                                                                                                 if the Recruiter has ever been              of these locations already has a STEP            is dangerously close to her
+if possible. (They may, however, place a STEP token on a location with an Unconfirmed (white) Mental Note.)
+                                                                                                                                               to one.                     token on it, so the Recruiter cannot place               current location!
+If the Recruiter has not visited any locations with the Feature,
+                                                                                                                                                                                        a new token there.
+or if all locations they’ve visited with the Feature already                 EXAMPLE 8: Dusty is on a location with C-4
+have tokens, the Recruiter declares that they cannot place            FG K-9 Assassination Dogs and Thought Couri-
+a new token.                                                                 ers. However, an Immortal elsewhere on the        Mental Notes
+IMPORTANT:                                                           board occupies a location with C-4 K-9 Assassina-         Mental notes help the Rogue Agents keep track of information they’ve discovered and when they discovered it. As they
+  • A Temple is not a Feature and cannot be asked about.             tion Dogs, and a 2nd Immortal occupies a different        place and confirm Mental Notes on the board, the Agents will start to see the Recruiter’s path take shape!
+  • Whenever the Recruiter is ASKed about a Feature, they            location with Thought Couriers. This means he can-
+                                                                     not ASK about either of these Features. He must           Each Mental Note has an Unconfirmed (white) side and Confirmed (green) side:
+    only need to reveal 1 location, regardless of how many
+    they have visited with that Feature. They should be careful      move to a different location in order to ASK about a           Unconfirmed Mental Notes
+    not to tell the Rogue Agents whether they have multiple          Feature that the Immortals are not occupying.                  These are used for tracking information the Rogue Agents suspect to be true.
+    options to choose from!                                                                                                         The Rogue Agents may place, move, or remove Unconfirmed Mental Notes any-
+                                                                                                                                    where on the game board at any time and may write any information they think is
+                                                                                                                                    relevant on them using a dry-erase marker.
+             EXAMPLE 9: Bill’s Agent
+          figure is on a location with a                                                                                            Confirmed Mental Notes
+        Flux Coffee Shop. He asks the                                                                                               These are for tracking information that the Recruiter has given.
+        Recruiter, “Have you ever been                                                                                              The Recruiter must place a Confirmed Mental Note when the
+               to a Flux Coffee Shop?”                                                                                              Rogue Agents use a REVEAL action (see page 14.) Once
+                                                                                                                                    a Confirmed Mental Note is placed, it cannot be changed or
+                                                                                                                                    removed from the game board.                                                           EXAMPLE 11
+
+                                                                                                                               Other than placing Mental Notes, the Rogue Agents may not take notes or otherwise record information they’ve received.
+                                                                                                                               A total of 15 Mental Note tokens can be on the board, so the Rogue Agents must use them wisely.
+                                                                                                                               EXAMPLE 11: When the Recruiter places a STEP token on the game board, it is often a good idea to place an Unconfirmed
+                                                                                                                               Mental Note next to it with the Time when it was ASKed about. This tells you the latest possible turn that the Recruiter visited
+                                                                                                                               that location since they can’t return to a location they’ve already visited.
+              The Recruiter checks her
+         Secret Map and sees that she                                                                                          No New STEP Token
+              has been to 2 Flux Coffee                                                                                        If the Recruiter cannot place a new STEP token in response to an ASK,
+             Shops so far. She chooses                                                                                         this can still provide valuable information! It means that the Recruiter
+               the location numbered 2,                                                                                        hasn’t visited any locations on the Map that have that Feature but don’t
+          since this is furthest from her                                                                                      have a token.
+         current location. She places a
+          STEP token on the matching                                                                                           You should track locations the Recruiter hasn’t visited by placing
+           location on the game board.                                                                                         Unconfirmed Mental Notes there and writing an X as well as the Time
+                                                                                                                               when it was ASKed about. If the Recruiter later places a STEP token on
+                                                                                                                               one of these locations, you will know they were there after the Time on
+                                                                                                                               your note!
+
+                                                                                                                               EXAMPLE 12: At 07:00, Meru asks the Recruiter if she’s been to a Sub-
+                                                                                                                               version Bookstore. The Recruiter replies that she can’t place a STEP
+                                                                                                                               token. None of the Subversion Bookstores have STEP tokens, so Meru
+                                                                                                                               and the other Rogue Agents can safely conclude the Recruiter did not
+12                                                                                                                             visit any of them in her first 7 moves.                               EXAMPLE 12                                              13
+REVEAL action                                                                                EXAMPLE 13: Bill reaches the         FG    Agent Abilities
+If your Agent is on a location with a STEP token, you may discard the STEP                  STEP token the Recruiter placed
+                                                                                            on Turn 9. He discards the STEP      Each Agent card has a unique ability that they may use once per activation.
+token to ask the Recruiter when they were in that location.
+                                                                                              token and asks the Recruiter,      Some abilities are actions, which means using the Agent’s ability counts as their
+          If you are at a location with one of the Immortals, you may not use the                “When were you here?”           1 action for the turn. Other abilities are free actions, which means the Agent can
+ FG                                                                                                                              use the ability before or after they move or take an action. (They may not use a free
+          REVEAL action.
+                                                                                                                                 action during their move or action.)
+The Recruiter must consult their Secret Map and place a Confirmed Mental                                                           • Meru: Psychic Crosshairs
+Note on that location with the specific Time that they visited it.                                                                   As an action: Ask the Recruiter if they are currently within 2 spaces of you in
+                                                                                                                                     a straight orthogonal line (including your current location). The Recruiter must
+FG       SHAKEDOWN action                                                                                                            respond “Yes” or “No” truthfully (but does not have to place a STEP token). This              Meru’s Psychic Crosshairs
+You may use the SHAKEDOWN action to gather information from Immortals.                                                               action may not be used when in a location with an Immortal.
+                                                                                                                                   • Henry Lyme: Mental Block
+An Agent must be at a location with an Immortal to use SHAKEDOWN. The                                                                Always: Immortals may not contact Recruits in your location or any location
+Agent may either start their turn in the Immortal’s location or use their move to                                                    orthogonally adjacent to you.
+go there. (An Agent may not use SHAKEDOWN in the middle of their move.
+                                                                                                                                   • Bill Falls: Detect Weakness
+                                                                                                                                     As a free action: Before or after your move, you may move 1 Immortal that is
+When you use SHAKEDOWN:
+                                                                                                                                     orthogonally adjacent to you 1 space in any orthogonal direction. You must obey
+  1. Choose any Feature on the board and ask the Recruiter if it it matches
+                                                                                                                                     all Immortal movement rules. You may not move an Immortal that is IN your
+     any of the 3 Feature cards behind their screen.                                         The Recruiter checks her Secret         location.
+  2. If you correctly identify one of the Recruiter’s cards, the Recruiter must             Map and sees that she visited that
+     immediately reveal it and place it face-up beside the game board. The                   location on turn 7, so she writes     • Dusty: Neuro Rhythm
+     Recruiter may no longer use this Feature to contact Recruits.                          a “7” on a Confirmed Mental Note         As a free action: You may move any Agent 1 space, plus 1 additional space for
+  3. You may push the Immortal from your location to any orthogonally                          and places it on that location.       each of the Recruiter’s Feature cards that have been exposed by
+     adjacent location. You must obey all Immortal movement rules (see                                                               SHAKEDOWNs. (For example, if 2 Feature cards have been exposed this game,
+     example 14.) You may push whether or not you correctly identified one                                                           you can move 1 Agent up to 3 spaces.) You must obey all Agent movement rules.
+     of the Recruiter’s Feature cards.
+                                                                                                                                 Ally Abilities
+IMPORTANT:                                                                                                                       During their activation, any Agent may use an Ally card ability. After using an Ally, it
+     • You may ask about any Feature on the board, not just Features at your                                                     is discarded. (This means each Ally can only be used once per game.)
+       location. (Remember Temples are not Features.)
+                                                                                                                                 TIP: In your first full “game,” the Rogue Agents will have only 1 Ally. They may unlock
+     • When a Recruiter’s Feature card is exposed, they should draw an “X”
+                                                                                                                                 more in SHIFT packages over the course of several games (see page 16.) If the
+                                                                                                                                                TM
+
+       through each matching circled Feature in all locations they have not yet                                                                                                                                                         Lyme’s Mental Block
+                                                                                                                                 Rogue Agents have multiple Allies, an Agent may use more than one in the same turn.
+       visited, to indicate they can no longer contact Recruits there. (Since this
+       does not affect any Recruits that were already contacted, they do not                                                       • Black Ops Dolphin
+       need to worry about crossing out locations they have visited.)                                                                When taking an ASK action, before the Recruiter answers, activate this Ally to force the Recruiter to place STEP
+     • You may not push an Immortal through Mayhem, or push them to a space                                                          tokens on all locations they have visited with the specified Feature (that do not already have a STEP token or
+       with another Immortal. If there is no legal move for an Immortal, you may                                                     Confirmed Mental Note). Then discard this card.
+       not push them.                                                                      The Rogue
+CAPTURE action
+                                                                                           Agents are                            End of Round
+                                                                                            hot on the                           After all 4 Agents have activated, the round ends. Stand all Agents upright and begin the next round with the Recruiter’s
+You may use a CAPTURE action at your location to attempt to capture                             trail…
+the Recruiter.                                                                                                                   next turn.
+
+If you are at a location with one of the Immortals, you may not use the                                                          Game End                                                                                   GAME A
+                                                                                                                                                                                                                            RECRUITER PLAYER
+                                                                                                                                                                                                                                                  MERU            BILL
+                                                                                                                                                                                                                                                                                      GAME
+                                                                                                                                                                                                                                                                                      RECRUITE
+CAPTURE action.                                                                                                                  The Rogue agents win the game if they CAPTURE the Recruiter, or if the Recruiter
+                                                                                                                                                                                                                                                   LYME           DUSTY
+
+
+
+                                                                                                                                 cannot make a legal move.                                                                       DATE          RECRUITER      TURN
+                                                                                                                                                                                                                                                           AGENTS WIN
+                                                                                                                                                                                                                                                                         RECRUITER
+                                                                                                                                                                                                                                                                         WINS (R/E)
+                                                                                                                                                                                                                                                                                           DAT
+The Recruiter must consult their Secret Map. If they are currently at your loca-                                                                                                                                            1                                                         1
+
+tion, they declare the CAPTURE is a HIT. They are captured, and the Rogue
+                                                                                                                                          The Recruiter wins if the Time token makes it to 14:00. They have evaded          2                                                         2
+
+Agents win!                                                                                                                       TM                                                                                        3                                                         3
+                                                                                                                                          capture! The Recruiter can also win if they have contacted 9 Recruits.            4                                                         4
+
+If the Recruiter is not currently at your location, they declare that the CAPTURE is a MISS, and play continues.                                                                                                            5                                                         5
+
+
+
+TIP: Use Unconfirmed Mental Notes to mark missed captures!                                                                              The Recruiter wins if the Time token makes it to 16:00, or if they have             6                                                         6
+
+                                                                                                                                  FG
+                                                                                                                                        contacted 12 Recruits.                                                              7                                                         7
+
+                                                                                                                                                                                                                            8                                                         8
+
+                                               EXAMPLE 14: Meru is in the same location as an Immortal and she decides           You can keep track of up to 4 sets of games on the back page of the rules. Fill in the     9                                                         9
+
+                                               to perform the Shakedown action. She chooses Thought Shield Umbrellas as          name of the player controlling the Recruiter and each of the agents. For each game         10                                                        10
+
+
+                                               her guess, and the Recruiter indicates that it is one of their 3 Feature cards.   played between this set of players, fill in the date and the Recruiter’s character (Ad     11                                                        11
+
+
+                                               The Recruiter reveals the Thought Shield Umbrella card and then puts an           Man, Pipe Girl…). If the Rogue Agents win, fill in the round in which they won. If the     12                                                        12
+
+                                                                                                                                                                                                                            13                                                        13
+                                               X on the Secret Map on every Thought Shield Umbrella that she has yet to          Recruiter wins, write an R (for Recruits) or E (for Evade) where (R)ecruits means          14                                                        14
+                                               move onto. Finally Meru pushes the Immortal one space away.                       they won by contacting the required number of recruits and (E)vade means they
+                                                                                                                                                                                                                            GAME C                MERU            BILL
+                                                                                                                                                                                                                                                                                      GAME
+14                                                                                                                               evaded capture for the entire game.                                                        RECRUITER PLAYER
+                                                                                                                                                                                                                                                   LYME           DUSTY           15 RECRUITE
+
+                                                                                                                                                                                                                                 DATE          RECRUITER      TURN       RECRUITER         DAT
+                                                                                                                                                                                                                                                           AGENTS WIN    WINS (R/E)
+The SHIFT System                                                                                                              Packing up the SHIFT System
+                                                                                                                                                                 TM
+
+
+
+
+                                                                                                                              Each SHIFT Package contains an original mini-comic by Matt Kindt. On the back cover of the comic is a diagram of all
+                                                                                                                                          TM
+
+
+                                                                                                                              the components that belong to that SHIFT Module (it does not show new standard components, as those are packed
+                                                                                                                                                                        TM
+
+                                                              The SHIFT System helps balance the game between
+                                                                               TM
+
+                                                                                                                              away in the main game box). When you put away the game, place the mini-comic back into the package with the back
+                                                              groups that play in the same roles over multiple sessions
+                                                                                                                              cover showing, so you can easily see what’s in that Module. This will help you when deciding which Modules to play with in
+                                                              (which we highly recommend). After a game, the losing side
+                                                                                                                              your next game!
+                                                              gets to open a SHIFT package, which will give them
+                                                                                    TM
+
+
+                                                              additional abilities to increase their odds in the next game.
+                                                              In this box, you will find 14 mysterious packages, known as
+                                                                                                                              All Packages Unlocked
+SHIFT packages, that contain extra content for the “game.”
+      TM                                                                                                                      Once all SHIFT packages have been opened, you’re free to play with them however you like. Some options you
+                                                                                                                                               TM
+
+
+                                                                                                                              might consider:
+The Recruiter for MIND MGMT and the Rogue Agents each have 7 numbered SHIFT packages. At the end of each full
+                                                                                     TM
+                                                                                                                                • “Reset” all of the SHIFT Modules (by placing each mini-comic back in the package with the front cover facing out),
+                                                                                                                                                         TM
+
+
+“game,” the side that lost opens their next SHIFT package, starting with 1 and proceeding to 7.
+                                                     TM
+                                                                                                                                   then start a new campaign with players on opposite sides.
+SHIFT Packages contain 2 kinds of components:
+      TM                                                                                                                        • Have each side’s opponents choose which SHIFT Module(s) they get to play with.
+                                                                                                                                                                                    TM
+
+
+
+  • SHIFT Modules are optional gameplay modes that use the components listed on the back of the comics contained
+           TM                                                                                                                   • Have players bid to be the Recruiter, using the number of SHIFT Modules they will grant to the Rogue Agents.
+                                                                                                                                                                                                  TM
+
+
+
+    inside the SHIFT Packages. Between games, store any SHIFT Module components in their respective Package so
+                     TM                                              TM
+
+
+    that they are separate from the base game components.
+  • Standard Components are not listed on the back of the comic books and are permanently added to the full “game”            Solo and Co-op
+    after the package is opened. Store all standard components in the main game box.
+                                                                                                                              To play the Solo or Co-op game you’re going to need to download the free app.
+IMPORTANT: Unlike Legacy games, content from the SHIFTTM Packages is intended to be added or removed depending on             Go to www.offthepagegames.com/mindmgmt or scan this QR Code.
+how you want to play but are never destroyed.                                                                                 While the app will walk you through the setup steps, it will not teach you how to play the game, so it is recommended that
+                                                                                                                              you play the competitive game before trying the solo or co-op game.
+Opening SHIFT Packages
+                          TM
+
+
+
+
+When you open a package, read all of its content carefully. Some content may need to be kept hidden from your
+opponents, or given to your opponents before the start of the game.
+Some SHIFT content may override rules established in this rulebook. In all cases, the new content supersedes
+                TM
+
+
+the rulebook.
+Visit the Flux Safe House for Content Clarification
+Whenever you see three wavy lines before a word on any component, you can go to www.fluxsafehouse.com and enter
+that word to learn more about those rules. Try it out now with this: RULEBOOK
+
+Using SHIFT Modules
+                     TM
+
+
+
+
+SHIFT Modules help balance the challenge of playing as the Recruiter or Rogue Agents. For example, if the Recruiter
+      TM
+
+
+wins a game, the Rogue Agents open a SHIFT Module that they can use in the next game, giving them a new edge.
+                                                TM
+
+
+
+
+Once you have opened multiple SHIFT Modules, you’ll need to decide which Modules you want to use at the start of
+                                      TM
+
+
+each game. Before setting up the game, lay out all the Modules you have opened, and then choose them as follows:
+    1. First, the side that lost the previous game chooses any number of Modules to use (this could be zero, some, or all
+        of the Modules previously opened).
+    2. Next, the side that won the previous game gets to choose which Modules they want to use. The number
+         they may choose is limited by how many Modules their opponents chose, and how many games they have won in
+        a row:
+      • If they won the previous game only, they choose 1 fewer SHIFT Modules than their opponents.
+                                                                          TM
+
+
+      • If they won the last 2 games, they choose 2 fewer SHIFT Modules than their opponents.
+                                                                TM
+
+
+      • If they won the last 3 or more games, they choose 3 fewer SHIFT Modules than their opponents.
+                                                                               TM
+
+
+
+
+Again, this side may choose to use no Modules at all and cannot choose unopened Modules. They may not be able to
+choose the number of Modules allowed because they have not opened that many Modules. This is fine - it means they
+have not lost much!
+NOTE: Record which side wins or loses each game on the back of this rulebook to help. If you are playing with different
+game groups, or your players want to switch sides, you can use the back of the rulebook to record multiple “campaigns” at
+the same time.
+
+
+
+
+16                                                                                                                                                                                                                                                     17
+                                                Design: Sen-Foong Lim & Jay Cormier
+                                 Illustrations, Design, and Comic Book Art and Writing: Matt Kindt
+                                                 Rulebook production: Sharlene Kindt
+                                                       Rules editor: Jeff Fraser
+                                             Rules proofing: Kevin Wilson & Matt Schafer
+                                                      App developer: Eric Raué
+                                                         Game Trayz Inserts:
+                                                   Noah Adelman and Bryce Cook
+
+
+
+
+                          Sen, Jay and Matt would like to thank everyone who had a hand in playtesting this
+                                         game and helping it become the game it is today.
+
+     The Lim Family                   Kevin Wilson                       Stewart McGowan                   Brian Fernandes
+     The Cormier Family               Jen Wilson                         Craig Bednar                      Elva Lu
+     Dark Horse Comics                Matt Leacock                       Sean Ross                         Aslyn, Bob, Jeff
+     Sharlene Kindt                   Sean Jacquemain                    Marcel Perro                      Andrei Filip
+     Ella Kindt                       Kris Moulton                       Shad Miller                       Jeremy Rozenhart
+     Charlie Olsen                    Jon Benjamin                       Eric Raue                         Gord Oscar
+     Brian Hurtt                      Brett Myers                        Tim Reinert                       Stephanie Kwok
+     Marie Enger                      Evan Derrick                       Chase Disher                      Zach Bearinger
+     Daniel Chabon                    Josh Cappel                        Adrian Walker                     Fred Wan
+     Chris Schweizer                  Jessey Wright                      Don Kirkby                        Greg Stoddard
+     Daryl Andrews                    Helana Hope                        Shawn Baker                       Brittany Cole
+     Jessica Davis                    Scott Veenvliet                    Kody Otter                        Graeme Jahns
+     Peter Wocken                     Michelle Veenvliet                 Amber-Rose                        Garrett M. Peterson
+     Nate Murray                      Curtis McGill                      Andy H
+
+      We couldn’t have done any of this without our amazing backers on Kickstarter. Thank you so much to them for being so
+         supportive and believing in this game from the start. And thanks to all the MIND MGMT fans around the world!
+
+
+
+                                                                                   TM
+
+
+
+
+                                         Published by Off the Page Games © 2021 all rights reserved
+                                                         www.offthepagegames.com
+
+     MIND MGMT and all characters featured herein are trademarks of Matt Kindt. All rights reserved. No portion of this publication may be
+     reproduced or transmitted, in any form or by any means, without the express written permission of Matt Kindt LLC. Names, characters,
+           places, and incidents featured in this publication either are the product of the author’s imagination or are used fictitiously.
+            Any resemblance to actual persons living or dead, events, institutions, or locales, without satiric, intent, is coincidental.
+                                                                   mattkindt.com
+
+                                                               Printed in China.
+18                                                                                                                                      19
+

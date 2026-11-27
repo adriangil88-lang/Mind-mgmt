@@ -1,0 +1,76 @@
+                                                                                                        Training Mission              Full Game
+                                            Setup
+A.One player volunteers or is randomly selected to play as                                                   Feature cards
+  the MIND MGMT Recruiter. All other players are Rogue
+  Agents.                                                                 O. The Recruiter shuffles the Feature cards and draws 3 at random.
+B.Place the game board face-up on the table. The board should be            They secretly look at them and place them face-up behind their
+  oriented so the Recruiter’s side is closest to the Recruiter (see         screen where the Rogue Agents cannot see them. On their
+  diagram). The opposite side is the Rogue Agents’ side.                    Secret Map, the Recruiter circles every Feature that matches
+                                                                            any of their 3 cards. Each feature exists 5 times on the map.
+  IMPORTANT: .Each location has 2 Features.
+
+C. Mayhem Tokens: 5 Mayhem tokens will be added to the board.             P. The Recruiter then performs 4 STEP Actions and marks them on
+  A Mayhem token is placed between any 2 locations on the board.             their secret board (as “2,” “3,” “4,” and “5”).
+  No one may place a Mayhem token such that it touches another
+  Mayhem token (either an “L”, or in a long line). The Recruiter          Q. The Recruiter collects Recruits during their starting STEPs by
+  places 1 Mayhem token first, then going clockwise, each player           visiting locations with circled Features. After the first 4 STEPS
+  places 1 Mayhem token until they are all placed.                         are complete, the Recruiter counts the number of circled features
+                                                                           on locations marked 1 through 5 and places that number of
+D. Place the             next to “01:00-05:00” on the Time Track.          Recruit tokens from the supply next to the “01:00-05:00”
+                        Time Token                                         space on the Time Track.
+
+E.Place each of the Rogue Agents’ Action cards under the                  R. Place Immortals: The Recruiter places 4 Immortal figures on
+  appropriate labels on the Rogue Agents’ side of the game                  the game board, obeying the following restrictions:
+  board, so that the action’s description is visible to everyone.               • Each Immortal must be placed in a different location.
+  Then do the same for the MIND MGMT Action cards.                              • Immortals may not be placed at locations on the outside
+                                                                                  edges of the game board (where the Agents will start).
+F.Place the Mental Note tokens, STEP tokens, and Recruit
+  tokens in a supply off to the side.
+                                                                                                ROGUE AGENTS SETUP
+G. Use 1 Recruit token to cover each of the “15:00” and “16:00”
+ spaces of the Time Track.                                                S. Then they distribute the 4 Agent cards as evenly as possible
+                                                                             between their players:
+                                                                             2-player game: The lone Rogue Agent controls all 4
+H. You should now have a total of 9 Recruits in the supply.
+                                                                             3-player game: Each of the 2 Rogue Agents controls 2 Agents.
+   There should be a total of 12 Recruits in the supply.                     4-player game: Each of the 3 Rogue Agents controls 1 Agent.
+                                                                             The 4th Agent is controlled by all Rogue Agents.
+                                                                             5-player game: Each of the 4 Rogue Agents controls 1 Agent.
+                          RECRUITER SETUP
+                                                                             Each Rogue Agent places their Agent card(s) in front of them,
+I. The Recruiter takes the Secret Map, Mental Screen, and                    with the side that does not have any printed abilities face-up.
+                                                                             Note: On the Training Mission, Agent cards do not have special
+   1 dry-erase marker. They place their Secret Map behind their              abilities, so it does not matter how players select them.
+   Mental Screen, orienting it to match the game board.
+                                                                            Choose Agents: When the Rogue Agents choose Agents to
+                                                                            control, they place their Agent cards with the ability text face-up.
+                                                                            They may either choose Agents randomly, or choose them based
+J. Mark Mayhem: Before choosing their starting location, the                on their abilities.
+   Recruiter marks the location of all Mayhem tokens on their Secret
+   Map. They may not pass through any Mayhem tokens during their           T. Each Rogue Agent takes the Agent figure(s) matching their
+   first STEPs.                                                               Agent card(s), and places them in any location(s) on the outside
+                                                                              edge of the game board.
+K.The Recruiter takes 1 MIND SLIP token and places it in front of
+  their Mental Screen, visible to the Rogue Agents.                       U.Place both Potential Recruiter cards under the POTENTIAL
+                                                                            label on the Rogue Agents’ side of the board. This is so the
+L.The Recruiter either chooses or randomly draws 1 Recruiter                Rogue Agents know which special abilities the Recruiter might
+  card, secretly looks at it, and places it behind their Mental Screen      have.
+  where the Rogue Agents cannot see it. They return the card that
+  was not selected to the box (being careful not to show it).
+                                                                          V. Ally Card: The Rogue Agents place any Ally cards they have
+               Recruiter cards       Potential Recruiter                     access to face-up under the ALLIES label. (The Rogue Agents
+                                                                             start with 1 ally, Black Ops Dolphin, but may unlock others in
+                                                                             SHIFT packages.)
+
+                                                                          W Place 2nd MIND SLIP: The Rogue Agents choose a location on
+                                                                            the board that is orthogonally or diagonally adjacent to one of
+                                                                            the Temples, and place the Recruiter’s 2nd MIND SLIP token
+M.The Recruiter chooses a starting location by writing “1” on any           there.
+  location on their Secret Map.
+                                                                          X. The Recruiter then draws an additional 2 Feature cards from the
+N.The Recruiter reveals their starting location to the Rogue Agents.         deck and places them face-up under the IMMORTAL RECRUIT-
+  They do this by taking a Mental Note token from the supply,                ING label on their side of the board.
+  flipping it to its “Confirmed” (green) side, and writing a “1” on it.
+  They place the token on the location on the game board that                  Start the game with the Recruiter’s first turn!
+  corresponds to the “1” they wrote on their Secret Map.
+
