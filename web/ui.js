@@ -178,7 +178,7 @@ async function passDevice(want){
   const who=want==='R'?'el Reclutador (MIND MGMT)':'los Agentes Rebeldes';
   await modal('Pasa el dispositivo',`<p>Ahora juega <b>${who}</b>.</p><p class="note">${want==='R'?'Los Agentes no deben mirar la pantalla.':'El Reclutador no tiene que esconder nada: su mapa secreto sigue oculto.'}</p>`,[{t:'Soy yo, continuar',v:1,pri:1}]);
   G.viewer=want;G.secret=true;G.needPass=false;render();}
-function humanAction(d){return new Promise(res=>{G.resolve=res;G.prompt=buildPrompt(d);render();});}
+function humanAction(d){return new Promise(res=>{G.resolve=res;G.curD=d;G.prompt=buildPrompt(d);render();});}
 function submit(a){if(G.resolve){const r=G.resolve;G.resolve=null;G.prompt=null;r(a);}}
 async function endGame(){
   const S=G.S;if(!S.winner)return;
@@ -352,7 +352,7 @@ async function pickFeature(title,allowExposed){
 function cellXY(c){return [(c%6)*CS,Math.floor(c/6)*CS];}
 function render(){
   const S=G.S;if(!S)return;
-  renderTop();renderBoard();renderSheet();renderDrawer();}
+  renderTop();renderBoard();renderSheet();renderDrawer();renderImms();}
 function renderTop(){
   const S=G.S,T=S.pub.T;const tr=$('#track');
   let html='';const alertsBy={};S.pub.alerts.forEach(a=>alertsBy[a.T]=a.n);
@@ -412,7 +412,7 @@ function renderBoard(){
   if(S.pub.slip2Cell!=null&&!S.pub.slipTrack.length){const [x,y]=cellXY(S.pub.slip2Cell);s+=`<g transform="translate(${x+CS-66},${y+CS/2-30})"><circle cx="28" cy="28" r="28" fill="#f6d77a" stroke="#6b4a00" stroke-width="4"/><text x="28" y="38" font-size="30" text-anchor="middle">⚡</text></g>`;}
   if(S.pub.slip3Cell!=null&&S.pub.slipTrack.length<2){const [x,y]=cellXY(S.pub.slip3Cell);s+=`<g transform="translate(${x+CS-66},${y+CS/2-30})"><circle cx="28" cy="28" r="28" fill="#f6d77a" stroke="#6b4a00" stroke-width="4"/><text x="28" y="38" font-size="30" text-anchor="middle">⚡</text></g>`;}
   // Inmortales
-  S.pub.imm.forEach((c,i)=>{if(c==null)return;const [x,y]=cellXY(c);s+=`<g transform="translate(${x+6},${y+6})"><circle cx="38" cy="38" r="38" fill="#111" stroke="#c9c9c9" stroke-width="5"/><clipPath id="ci${i}"><circle cx="38" cy="38" r="33"/></clipPath><image href="${AS.face['imm'+(i+1)]}" x="5" y="5" width="66" height="66" clip-path="url(#ci${i})" preserveAspectRatio="xMidYMid slice"/><text x="38" y="86" font-size="22" text-anchor="middle" fill="#fff" stroke="#000" stroke-width="4" paint-order="stroke" font-weight="900">☠${i+1}</text></g>`;});
+  S.pub.imm.forEach((c,i)=>{if(c==null)return;const [x,y]=cellXY(c);const selI=G.ui&&G.ui.immSel===i;s+=`<g transform="translate(${x+6},${y+6})">${selI?'<circle cx="38" cy="38" r="52" fill="none" stroke="#ffe07a" stroke-width="9" stroke-dasharray="16 8"/>':''}<circle cx="38" cy="38" r="38" fill="#111" stroke="${selI?'#ffe07a':'#c9c9c9'}" stroke-width="5"/><clipPath id="ci${i}"><circle cx="38" cy="38" r="33"/></clipPath><image href="${AS.face['imm'+(i+1)]}" x="5" y="5" width="66" height="66" clip-path="url(#ci${i})" preserveAspectRatio="xMidYMid slice"/><text x="38" y="86" font-size="22" text-anchor="middle" fill="#fff" stroke="#000" stroke-width="4" paint-order="stroke" font-weight="900">☠${i+1}</text></g>`;});
   // Agentes
   const byc={};S.pub.agents.forEach((g,i)=>{if(g.cell==null)return;(byc[g.cell]=byc[g.cell]||[]).push(i);});
   const slots=[[CS-86,CS-190],[CS-150,CS-190],[CS-86,CS-130],[CS-150,CS-130]];
@@ -493,6 +493,40 @@ function showMenu(){
   $('#mGo',m).onclick=()=>{const w=sel.who;startGame({mode:sel.mode,rec:(w==='hr'||w==='hh')?'human':'ai',rog:(w==='ha'||w==='hh')?'human':'ai',rogues:w==='hh'?+sel.n:1,shift:sel.mode==='full'?sel.shift.slice():[]});};
   $('#mRules',m).onclick=showRules;$('#mTrain',m).onclick=()=>trainAI();}
 function showRules(){openRules(null);}
+// ---------------- Columna de Inmortales (derecha) + qué pueden hacer ----------------
+function immLabel(i){const S=G.S;return (i===0&&M.hasShift(S,'rhm'))?'Right-Hand Man':'Inmortal '+(i+1);}
+function immInfoHTML(i){
+  const S=G.S,c=S.pub.imm[i],F=M.FEATS,FE_=M.FEAT_ES;if(c==null)return `<b>${immLabel(i)}</b><br>Fuera del juego.`;
+  const rt=S.phase==='R'&&!S.winner,t=S.turn,L=[];
+  L.push(`<b>${immLabel(i)}</b> · casilla <b>${cn(c)}</b>${F[c].length?' ('+F[c].map(f=>FE_[f]).join(', ')+')':''}`);
+  const mv=M.immMovesOf(S,i);
+  let mvTxt=mv.length?mv.map(cn).join(', '):'ninguna (bloqueado)';
+  L.push(`<u>Movimiento:</u> 1 casilla, ortogonal o diagonal; no a otro Inmortal ni a través de Mayhem. Ahora puede ir a: ${mvTxt}.`+(rt?(t.imm===0&&!t.inq?' <i>Aún puedes mover un Inmortal este turno.</i>':' <i>Ya has movido un Inmortal este turno.</i>'):''));
+  if(i===0&&M.hasShift(S,'rhm')){try{const r=M.rhmReach(S);L.push(`<u>Right-Hand Man:</u> en lugar de mover un Inmortal puede moverse hasta 2 casillas ortogonales ignorando Mayhem (ahora: ${r.length?r.map(cn).join(', '):'ninguna'}) y, si no has visitado su casilla, contacta reclutas con tus Características.`);}catch(e){}}
+  const ags=S.pub.agents.map((g,k)=>g.cell===c?agName(k):null).filter(Boolean);
+  L.push(`<u>Bloqueo:</u> mientras esté ahí, ${ags.length?ags.join(', ')+' no puede'+(ags.length>1?'n':'')+' ':'ningún Agente en su casilla puede '}usar ASK, REVEAL ni CAPTURE`+(F[c].length?`, y nadie puede hacer ASK sobre ${F[c].map(f=>FE_[f]).join(' / ')}`:'')+'.');
+  const cards=S.pub.immCards,can=M.contactOptions(S),R=[];
+  cards.forEach(f=>{if(!F[c].includes(f))return;const others=S.pub.imm.map((cc,k)=>k!==i&&cc!=null&&F[cc].includes(f)?cn(cc):null).filter(Boolean);
+    R.push(`${FE_[f]}: ${can.includes(f)?'<b>¡puede reclutar ya!</b> (con '+others.join(', ')+')':(others.length?'con '+others.join(', ')+' pero algo lo impide (Mental Block / Psychic Net)':'necesita otro Inmortal en una casilla con esa Característica')}`);});
+  L.push(`<u>Reclutar:</u> `+(R.length?R.join('; '):'su casilla no tiene ninguna Característica de tus cartas de Reclutamiento Inmortal ('+(cards.length?cards.map(f=>FE_[f]).join(', '):'sin cartas')+').'));
+  L.push(`<u>Agentes:</u> un Agente en su casilla puede hacer SHAKEDOWN contra él y empujarlo 1 casilla ortogonal (no a Mayhem ni a otro Inmortal).`);
+  return L.join('<br>');}
+function selImm(i){
+  const S=G.S;if(!S)return;G.ui=G.ui||{};
+  if(G.ui.immSel===i){G.ui.immSel=null;if(G.ui.sub==='imm'){G.ui.sub=null;G.ui.sel=null;}try{if(G.resolve&&G.curD)G.prompt=buildPrompt(G.curD);}catch(e){}render();return;}
+  G.ui.immSel=i;
+  try{const d=M.decision(S);if(d&&d.kind==='rturn'&&G.prompt&&d.acts&&d.acts.some(a=>a.t==='imm'&&a.i===i)){G.ui.sub='imm';G.ui.sel=i;}else if(G.ui.sub==='imm'){G.ui.sub=null;G.ui.sel=null;}}catch(e){}
+  try{if(G.resolve&&G.curD&&G.prompt)G.prompt=buildPrompt(G.curD);}catch(e){}
+  render();}
+function renderImms(){
+  const S=G.S,el=$('#imms'),inf=$('#immInfo');if(!el)return;
+  if(!S||S.cfg.mode!=='full'||!S.pub.imm.length||S.pub.imm.every(c=>c==null)){el.style.display='none';inf.style.display='none';return;}
+  el.style.display='flex';
+  el.innerHTML=S.pub.imm.map((c,i)=>`<button class="imt ${G.ui.immSel===i?'on':''} ${c==null?'off':''}" data-i="${i}" title="${immLabel(i)}"><img src="${AS.face['imm'+(i+1)]}"><small>${i===0&&M.hasShift(S,'rhm')?'RHM':(c==null?'—':cn(c))}</small></button>`).join('');
+  $$('.imt',el).forEach(b=>{b.onclick=e=>{e.stopPropagation();selImm(+b.dataset.i);};});
+  if(G.ui.immSel!=null&&S.pub.imm[G.ui.immSel]!=null||G.ui.immSel!=null){inf.style.display='block';inf.innerHTML=immInfoHTML(G.ui.immSel)+'<button class="immx">✕</button>';$('.immx',inf).onclick=e=>{e.stopPropagation();G.ui.immSel=null;if(G.ui.sub==='imm'){G.ui.sub=null;G.ui.sel=null;}try{if(G.resolve&&G.curD)G.prompt=buildPrompt(G.curD);}catch(e){}render();};}
+  else inf.style.display='none';}
+
 // ---------------- Reglamento consultable durante la partida ----------------
 let RB=null;
 function rbLoad(){if(RB)return RB;const doc=new DOMParser().parseFromString('<body>'+(window.RULEBOOK_HTML||'')+'</body>','text/html');
@@ -554,7 +588,7 @@ function cellInfo(c){const S=G.S;let t=`<b>${cn(c)}</b> `;if(M.TEMPLE[c])t+='—
   toast(t);}
 // ---------------- arranque ----------------
 function boot(){
-  document.body.innerHTML=`<div id="app"><div id="top"><button class="hb" id="hb">☰</button><button class="hb" id="rbb" title="Reglas">📖</button><div id="track"></div><div id="rc"></div></div><div id="sub"></div><div id="bw"><svg id="board" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet"></svg></div><div id="sheet"></div></div><div id="drawer"></div><div id="veil"></div><div id="menu"></div>`;
+  document.body.innerHTML=`<div id="app"><div id="top"><button class="hb" id="hb">☰</button><button class="hb" id="rbb" title="Reglas">📖</button><div id="track"></div><div id="rc"></div></div><div id="sub"></div><div id="bw"><svg id="board" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet"></svg><div id="imms"></div><div id="immInfo"></div></div><div id="sheet"></div></div><div id="drawer"></div><div id="veil"></div><div id="menu"></div>`;
   $('#hb').onclick=()=>toggleDrawer(true);$('#rbb').onclick=()=>openRules(rbCtx());$('#veil').onclick=()=>toggleDrawer(false);
   setupPointer();window.addEventListener('resize',()=>{if(G.S)fitView();});
   showMenu();}

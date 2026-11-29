@@ -4,7 +4,7 @@ const who=process.argv[2]||'hr',mode=process.argv[3]||'full',maxSteps=+process.a
   const b=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox']});
   const p=await b.newPage({viewport:{width:390,height:844},deviceScaleFactor:1});
   const errs=[];p.on('pageerror',e=>errs.push('PE '+e.message));p.on('console',m=>{if(m.type()==='error')errs.push('CE '+m.text());});
-  await p.goto('file:///home/claude/work/mindmgmt.html');await p.waitForTimeout(500);
+  await p.goto('file:///home/claude/mind-mgmt/mindmgmt.html');await p.waitForTimeout(500);
   await p.click(`#mWho button[data-v="${who}"]`);
   if(mode==='training')await p.click('#mMode button[data-v="training"]');
   for(const v of (process.env.SHIFT||'').split(',').filter(Boolean))await p.click(`#mShift button[data-v="${v}"]`);

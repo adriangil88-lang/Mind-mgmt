@@ -522,7 +522,7 @@ function options(S){const d=decision(S);if(!d||d.kind==='end'||d.kind==='none')r
 function clone(S){const r=S.rng;S.rng=null;const c=JSON.parse(JSON.stringify(S));S.rng=r;c.rng=mulberry((Math.random()*4294967296)>>>0);return c;}
 function publicView(S){return JSON.parse(JSON.stringify({cfg:S.cfg,pub:S.pub,phase:S.phase,winner:S.winner,why:S.why}));}
 
-return {twPaths,twEdges,twRegion,twValid,hasShift,distAg,windMoves,hasMark,dirOf,cardPool,ROWS,COLS,N,FEATS,TEMPLE,TEMPLES,FEAT_ES,FEAT_EN,GRID,AGENTS,RCARDS,ALL_EDGES,rc,idx,isEdge,ekey,mayhemLegal,stepNbrs,immNbrs,reach,orthAdj,blocked,
+return {rhmReach,twPaths,twEdges,twRegion,twValid,hasShift,distAg,windMoves,hasMark,dirOf,cardPool,ROWS,COLS,N,FEATS,TEMPLE,TEMPLES,FEAT_ES,FEAT_EN,GRID,AGENTS,RCARDS,ALL_EDGES,rc,idx,isEdge,ekey,mayhemLegal,stepNbrs,immNbrs,reach,orthAdj,blocked,
  newGame,decision,options,act,clone,publicView,rActions,aActions,recMoves,recStepOptions,slipTargets,slipTokens,vertTouch,cornerVerts,immAllMoves,immMovesOf,contactOptions,extraOptions,eligibleAsk,
  circled,circledNow,netZone,recCur,visited,totalRecruits,lymeBlocks,immFeatureBlocked,immOccupied,addNote,removeNote,moveNote,mulberry,shuffle,billMoves,hasPath4,orthNbrsNoBlock,orthAdj,
  ORTH,DIAG};
