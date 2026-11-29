@@ -10,3 +10,6 @@ Digitalización jugable de *Mind MGMT* (Off the Page Games): humano vs humano y 
 - Las FAQ del diseñador mandan sobre el reglamento; ver la sección «Aclaraciones» del reglamento integrado.
 
 Proyecto de aficionado sin afiliación con Off the Page Games. Las imágenes del juego pertenecen a sus propietarios.
+
+## Modo sin conexión
+Tras `python3 build.py` y copiar mindmgmt.html a index.html, ejecutar `python3 tools/mk_offline.py` (regenera sw.js con versión nueva, offline-files.json e inyecta el aviso «Instalación completa» de offline.js).
